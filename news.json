@@ -1,12 +1,26 @@
 {
-    "generated_at": "2026-11-30T02:23:47.551074+09:00",
+    "generated_at": "2026-11-30T08:39:19.296338+09:00",
     "articles": [
+        {
+            "company_id": "daiwa_house",
+            "title": "米ニュージャージー/分譲マンション竣工/ 大和ハウス、日鉄興和不 - 建設通信新聞Digital",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fUmt0OElFSU1DN3hyNk84a2EwN0hfanNqYnZmODdTcmdISFRxWWxxc2JnS19PRHAyd0ltQkt0S0dyZFhIdHZaQ2VUR1NpSnp0Wk5aRzB4TWc?oc=5",
+            "published": "2026-11-30T04:55:00+09:00",
+            "source": "建設通信新聞Digital"
+        },
         {
             "company_id": "panasonic_homes",
             "title": "【京都芸術大学徒歩1分】パナホーム施工の一棟アパート＆戸建！ - www.rakumachi.jp",
             "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSWlpZXU2WUY5anJNSDRtbk1lemVYbXM5WUNab0hleHNNNUdUaElTTmlSRkduOEpiVFBrOUd3Qk41WHZna2Q1R0ljbEYtVlBLT2QyLVlyaFozYWFLUzg4b0lFbkp5TFZHWlIxdXZkZ1U3UGRWall3TXFoaS1YSHNRSVpDQQ?oc=5",
             "published": "2026-11-29T15:48:30+09:00",
             "source": "www.rakumachi.jp"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "はじめての積水ハウス ご来場キャンペーン - 家サイト",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CZGdBSEVnN2hfV3NkOE51Q3hoMFJpR1Q2UFI0cVlIQVc4VkV4aDlrX01oT2JiNVZoNnJicWhld1dGcVJtRFhlaENhODFWLWlxeTBXUkNZN2lpb2pPSjcxZVZzSGVab3NvV195bkRVTEU?oc=5",
+            "published": "2026-11-29T10:13:41+09:00",
+            "source": "家サイト"
         },
         {
             "company_id": "sumitomo_forestry",
@@ -21,6 +35,13 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QeUZpcnZJck5PaHlRc0VBVDF1QVJYcWNsYjY0MzRHMHBrWllEdEFWcnp5OUVqM0RYTnU3SFFiNHNnUEpPaTFkd1o5RXZRRUU1eHduNFZR?oc=5",
             "published": "2026-11-29T08:09:48+09:00",
             "source": "千葉日報オンライン"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "【海外】米シアトルの住宅を追加取得、積水ハウス・リート - 日経不動産マーケット情報",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kZVNYMFFiY2FkR2hPNkg2b1F4b3U1R0dzSWh6V1o0SkdrZlBvVTJhalY1QnhNVXRWNUdFcVZKNzZ1emNrNTdyU2s2MTRIckozMGJULUFkRlotTVgxSUpvY09B?oc=5",
+            "published": "2026-11-29T04:18:32+09:00",
+            "source": "日経不動産マーケット情報"
         },
         {
             "company_id": "sekisui_house",
@@ -70,6 +91,13 @@
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CS3E0Q1JqQVZkQ1FyZk4wQnkxMjM2UG5qWDJhSUdsdEhKajdsa05EOHJ6bjNsTmpDd1RjdlNybk5fTHllcEFlMDA2dlBVRVE1bEE?oc=5",
             "published": "2026-11-28T13:53:49+09:00",
             "source": "電波新聞デジタル"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "≪2027年竣工・大和ハウス施工≫浅草の新築一棟ホテル - 健美家",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PSGVRbjM2dEQ1NVBJMUFOU0ZrSlFHbTlEc2U4ZG83MFBJbVlvQkVVV0FBSUluRFJJcXd4TVpTNldtSFp5c0swMGhIcFhidlJReWJZMTNydUg2N3MybTV1UDlfd2tzX2JMVlVFWQ?oc=5",
+            "published": "2026-11-28T10:25:57+09:00",
+            "source": "健美家"
         },
         {
             "company_id": "daiwa_house",
@@ -136,15 +164,15 @@
         },
         {
             "company_id": "sekisui_house",
-            "title": "アルプスピアホーム×積水ハウス 共同建築事業 耐震性と断熱にこだわった内外装や設備が融合「どうしてもこの技術を学びたい」【長野】（abn長野朝日放送） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54eGVUTGRfTVhodnlJTlI0bWU3a3RWZnZZa29NUUxnb0s2amx2dnRBODdaUHAxTGtyUWZyVk44dTNvM0l2NGdhRnJGWWU0b2t3bUpmdjE1c0MtOFlOcXlJSWZYc2FhdXExZVVoTGY1U1cwYkcxNjVqSGxLMVZPbm8?oc=5",
+            "title": "アルプスピアホーム×積水ハウス 共同建築事業 耐震性と断熱にこだわった内外装や設備が融合「どうしてもこの技術を学びたい」【長野】 (abn長野朝日放送) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2FMaDhOR1VjMENSd0NNT3dNd0tHV05VQ2pRQUJoYTBWR0w1XzY4ckVGbVF2WTY1UlU1OFdUeGJyM0tCdFlqQXA5UHptaG5KWlVTOUN6N1VhOTRnVjZ1U1JUanlMWDNsVUVyaVA1LTBvbWZ0SWtSSFVuZEZ6X1RxVGYtb0E4bUNPdzJvTk93?oc=5",
             "published": "2026-11-27T18:27:47+09:00",
             "source": "Yahoo!ニュース"
         },
         {
             "company_id": "sekisui_house",
-            "title": "アルプスピアホーム×積水ハウス 共同建築事業 耐震性と断熱にこだわった内外装や設備が融合「どうしてもこの技術を学びたい」【長野】 (abn長野朝日放送) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2FMaDhOR1VjMENSd0NNT3dNd0tHV05VQ2pRQUJoYTBWR0w1XzY4ckVGbVF2WTY1UlU1OFdUeGJyM0tCdFlqQXA5UHptaG5KWlVTOUN6N1VhOTRnVjZ1U1JUanlMWDNsVUVyaVA1LTBvbWZ0SWtSSFVuZEZ6X1RxVGYtb0E4bUNPdzJvTk93?oc=5",
+            "title": "アルプスピアホーム×積水ハウス 共同建築事業 耐震性と断熱にこだわった内外装や設備が融合「どうしてもこの技術を学びたい」【長野】（abn長野朝日放送） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54eGVUTGRfTVhodnlJTlI0bWU3a3RWZnZZa29NUUxnb0s2amx2dnRBODdaUHAxTGtyUWZyVk44dTNvM0l2NGdhRnJGWWU0b2t3bUpmdjE1c0MtOFlOcXlJSWZYc2FhdXExZVVoTGY1U1cwYkcxNjVqSGxLMVZPbm8?oc=5",
             "published": "2026-11-27T18:27:47+09:00",
             "source": "Yahoo!ニュース"
         },
@@ -170,6 +198,20 @@
             "source": "ニコニコニュース"
         },
         {
+            "company_id": "daiwa_house",
+            "title": "大和ハウス工業(株)【1925】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RnRlSVBqVUVBTGZ4dEd0d0lSYTJWcTItQVFjRktudUxfR3gtUGtKSVdQUmFyb3M4TmRvNmFOeVU2QTN5T3VNcTcxMVo1bmFfNnc?oc=5",
+            "published": "2026-11-27T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "大和ハウス工業(株)【1925】：掲示板 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FY1NWVklDa1JOMnJlVHhQcDZuZ3E0b3FoNk0tR215VzQ0dzYzejV6aDBjYndGUlBrZkNiMjVadlh1MjJyWGRQeTZYOUlia3ViWk1HSXZ0V3k5QQ?oc=5",
+            "published": "2026-11-27T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
             "company_id": "sumitomo_forestry",
             "title": "住友林業(株)【1911】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bUJfR1A5VWdKakxRN0dJUzNqd3d6eGtaQzczNnZpc1pCZTgyYWNub0xpRzhBb2xCVHpfQlRpQkp1QVV1bkxfVTk5RXNSWjFNZUE?oc=5",
@@ -178,15 +220,15 @@
         },
         {
             "company_id": "sumitomo_forestry",
-            "title": "住友林業(株)【1911】：掲示板 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMkUtWjFpU3RmWDJVYm9DRGk5X25YLXM5bVVMTWN1MUlxLUNxcDRodDFCV0pITDdndXpXbm1Sb1VwYnk5blJCWEh6M3ZiV0RsREVfYjBobEJSUQ?oc=5",
+            "title": "住友林業(株)【1911】：株主優待 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5leGhDT19MNUxzdXBBdUNHcURXQWZfTDk5Qk5uenkwTzNJdkJrbjFlREJ3SWdoOWhQeHlvZUhLejJ2U0pZcWNWaTN3Ykc2LUV4SERKVWRNaElIRGVuN3hz?oc=5",
             "published": "2026-11-27T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "大和ハウス工業(株)【1925】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RnRlSVBqVUVBTGZ4dEd0d0lSYTJWcTItQVFjRktudUxfR3gtUGtKSVdQUmFyb3M4TmRvNmFOeVU2QTN5T3VNcTcxMVo1bmFfNnc?oc=5",
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業(株)【1911】：掲示板 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMkUtWjFpU3RmWDJVYm9DRGk5X25YLXM5bVVMTWN1MUlxLUNxcDRodDFCV0pITDdndXpXbm1Sb1VwYnk5blJCWEh6M3ZiV0RsREVfYjBobEJSUQ?oc=5",
             "published": "2026-11-27T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
         },
@@ -223,6 +265,13 @@
             "title": "住友林業(株)【1911】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kZHBULXB5RmdtWm1OUFhaMjgySVRfZ2MtbFgxcVVob0hSdHVBQlFUWm1DWmdMV1REN3N5YlNIcExIajJ0RU5YdTZaUjV1elF2UDFraUhSWjJ2NkRMWmlJ?oc=5",
             "published": "2026-11-27T15:59:13+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス(株)【1928】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTmR6dWZuaUF6UEQxcTZVblhhMzdqd2l0eE43OURLakJveTNwUjdWbFZfNTBGR1BDb2dvSG1CdVpHNk5CSzRnc1pEUGRDNnFJUXl2ZnhQUjYxU3R0TlRr?oc=5",
+            "published": "2026-11-27T15:56:16+09:00",
             "source": "Yahoo!ファイナンス"
         },
         {
@@ -357,6 +406,13 @@
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lYS1xdHh1el9UdnZVbmlmZWp6SzZtVFM4V3NWNHplUjZVdmsyMTEwR3g4OHZtWl9zd2RjQjFDWkdHS1phcjlSQXc4d1pBNERrYWc?oc=5",
             "published": "2026-11-27T12:42:52+09:00",
             "source": "SBSマイホームセンター"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウスが安全・安心の技術をビルダーにオープン化 業界初の共同建築事業「SI事業」で国内の良質な住宅ストック形成に貢献 信州エリア初、積水ハウスとアルプスピアホームが11月より事業開始 | 積水ハウス株式会社 - Digital PR Platform",
+            "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1GcDFyVUptaVVXRnhvMkRpeFJDaXdaazl2cXh5V1hzZzlydDNuWHVfdjFEaTVYUktENjZmMklXY1BZc1E?oc=5",
+            "published": "2026-11-27T12:00:17+09:00",
+            "source": "Digital PR Platform"
         },
         {
             "company_id": "sekisui_house",
@@ -583,13 +639,6 @@
             "source": "PR TIMES"
         },
         {
-            "company_id": "sumitomo_forestry",
-            "title": "LGBTQ取組み評価の「PRIDE指標」で5年連続ゴールド認定 住友林業株式会社 - 新潟日報",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HbXU0S2FFeGRDaWtCSUNqdDVWeURDTG9LbmJlcUQwYTUxSmduRW1YbkRHZllTSmgtSHdMLXJYamZvc0xtb0UyTkVhZzRXRUpTMU1ZclFIWmRrSTlJSEE?oc=5",
-            "published": "2026-11-26T10:00:00+09:00",
-            "source": "新潟日報"
-        },
-        {
             "company_id": "daiwa_house",
             "title": "「PRIDE指標２０２６」で６年連続ゴールドを受賞 - 共同通信PRワイヤー",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CVGtEX1VGRm5PR0k1dFJGcVotdFExTEExYlBKTlF3U2hMdW0wQ3BIRW5xeGJOXy12SWFqMWxyejF1MDFtMzhHcHpHaGNFTkJmN1FWNFhxa3dGNkk?oc=5",
@@ -600,6 +649,13 @@
             "company_id": "daiwa_house",
             "title": "「PRIDE指標２０２６」で６年連続ゴールドを受賞 大和ハウス工業株式会社 - 新潟日報",
             "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkRlo3azRmMHVDZXU0QkN6RnF2QWdFbFYwVEg2OE5fSlBuaVR2R3k3RVhRY05ySE1KWXFKdUsxQkZhWDNwTWJmNE5FMWx3WlBVcG9aZE5tU2J0RDhVMFE?oc=5",
+            "published": "2026-11-26T10:00:00+09:00",
+            "source": "新潟日報"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "LGBTQ取組み評価の「PRIDE指標」で5年連続ゴールド認定 住友林業株式会社 - 新潟日報",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HbXU0S2FFeGRDaWtCSUNqdDVWeURDTG9LbmJlcUQwYTUxSmduRW1YbkRHZllTSmgtSHdMLXJYamZvc0xtb0UyTkVhZzRXRUpTMU1ZclFIWmRrSTlJSEE?oc=5",
             "published": "2026-11-26T10:00:00+09:00",
             "source": "新潟日報"
         },
@@ -1017,25 +1073,25 @@
             "source": "Yahoo!ニュース"
         },
         {
+            "company_id": "daiwa_house",
+            "title": "大和ハウスパーキング、純水洗車場「D-Wash」静岡県初出店「カインズ浜松小豆餅店」をオープン - Car Watch",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ldUMwTWstaTBGVWNXaWxiS3VHbUhEeTJvQURLZnhqcnVqdFFOX1U1YW0yM2FITk5CMVFDSzhzWHF6N0JlZVkyNC1td3UxWXg5X0tDUE9GSjY5cC1aU0RpMzk5bU0?oc=5",
+            "published": "2026-11-20T17:00:00+09:00",
+            "source": "Car Watch"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "静岡県初出店 純水洗車場「D-Washカインズ 浜松小豆餅店」2026年11月27日オープン(ニュースリリース) - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94VUFZUmxuaUhtMC1uTHU3T2NDSWIyWDhEdzFLUkw4VEljTmFVa3BhZUlSVGlvMTZERkU5RnpsNlcwMmZ1NU96OW5oWHBXSmhGS0pYVUdOUjU4VUJqeWgyTzkxVWd4NzUyTEE?oc=5",
+            "published": "2026-11-20T17:00:00+09:00",
+            "source": "PR TIMES"
+        },
+        {
             "company_id": "panasonic_homes",
             "title": "「ハレを、愛でる家」モデルハウス整備 パナソニックホームズ岡山支社、採光に工夫 - 山陽新聞",
             "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NOEM1TU1QNnpvV2NjZS1qZFdCVl90ejd6Um5XbEpDa0hhTm9VcUxTVEN0YXlsbFpCX2o1VVZMa0ZUQUU0SE43dEVBOXpWSVlwZGtGdzYxY3JfSldsUzFHdmR1MktCQ2MxRlZ4b0J2SVZlNkhuODc4?oc=5",
             "published": "2026-11-20T17:00:00+09:00",
             "source": "山陽新聞"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業(株)【1911】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2SjU0R0NOZ3lmQ3J0TGVNNnRyMnAtdkJNaHdSWVFEcF9pS3l2cFdjZTZNUE00NFgwbmFETHhGQ3lZVlBtSFBJTURUVFRDdjdNRG1hYnNBcG4wX0M0UnFj?oc=5",
-            "published": "2026-11-20T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業(株)【1911】：株主優待 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5leGhDT19MNUxzdXBBdUNHcURXQWZfTDk5Qk5uenkwTzNJdkJrbjFlREJ3SWdoOWhQeHlvZUhLejJ2U0pZcWNWaTN3Ykc2LUV4SERKVWRNaElIRGVuN3hz?oc=5",
-            "published": "2026-11-20T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "sekisui_house",
@@ -1066,25 +1122,11 @@
             "source": "Yahoo!ファイナンス"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "大和ハウスパーキング、純水洗車場「D-Wash」静岡県初出店「カインズ浜松小豆餅店」をオープン - Car Watch",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ldUMwTWstaTBGVWNXaWxiS3VHbUhEeTJvQURLZnhqcnVqdFFOX1U1YW0yM2FITk5CMVFDSzhzWHF6N0JlZVkyNC1td3UxWXg5X0tDUE9GSjY5cC1aU0RpMzk5bU0?oc=5",
-            "published": "2026-11-20T17:00:00+09:00",
-            "source": "Car Watch"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "大和ハウス工業(株)【1925】：掲示板 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FY1NWVklDa1JOMnJlVHhQcDZuZ3E0b3FoNk0tR215VzQ0dzYzejV6aDBjYndGUlBrZkNiMjVadlh1MjJyWGRQeTZYOUlia3ViWk1HSXZ0V3k5QQ?oc=5",
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業(株)【1911】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2SjU0R0NOZ3lmQ3J0TGVNNnRyMnAtdkJNaHdSWVFEcF9pS3l2cFdjZTZNUE00NFgwbmFETHhGQ3lZVlBtSFBJTURUVFRDdjdNRG1hYnNBcG4wX0M0UnFj?oc=5",
             "published": "2026-11-20T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "小平市初の市街地再開発事業「アトラスタワー小平小川」が竣工し、「小川パレット」が本格始動 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0MENZZ1l6ZUhGRy1EaldTcDVFX1haeDY0MVl0c20xUkVOQldrbUlOR2tHUXY3bTltZmJRVWlpWUVwanhjVjFtZTV6VmJIYW9LQmZNRTdXYURfV3RRQXJQOHhsa3RpNkgtT1E?oc=5",
-            "published": "2026-11-20T17:00:00+09:00",
-            "source": "PR TIMES"
         },
         {
             "company_id": "hebel_haus",
@@ -1092,6 +1134,13 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VZVFOU2wzZER3WXJrdU5zX3BnYTJXRjdFNXRjYXZJb0Q0OUhXWGtBRF91NjF5eUtxRVJsa0MzdlRJR2tLeUVHSXJSR1YzY3FFX2wxX0lR?oc=5",
             "published": "2026-11-20T17:00:00+09:00",
             "source": "Housing Tribune Online"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "小平市初の市街地再開発事業「アトラスタワー小平小川」が竣工し、「小川パレット」が本格始動 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0MENZZ1l6ZUhGRy1EaldTcDVFX1haeDY0MVl0c20xUkVOQldrbUlOR2tHUXY3bTltZmJRVWlpWUVwanhjVjFtZTV6VmJIYW9LQmZNRTdXYURfV3RRQXJQOHhsa3RpNkgtT1E?oc=5",
+            "published": "2026-11-20T17:00:00+09:00",
+            "source": "PR TIMES"
         },
         {
             "company_id": "sekisui_house",
@@ -1127,13 +1176,6 @@
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YR1BNZlRNZkg5dGdFSGpLVzBGcXc4YWZxWThjQXVUYXRtcENhX2NRTWwtS2ZwR2xqd1dxd2ZGS3VTNlFpUUFSeGlFZ25FcnhVRlZjMw?oc=5",
             "published": "2026-11-20T15:51:55+09:00",
             "source": "物流ニュースのLNEWS"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "静岡県初出店 純水洗車場「D-Washカインズ 浜松小豆餅店」2026年11月27日オープン(ニュースリリース) - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94VUFZUmxuaUhtMC1uTHU3T2NDSWIyWDhEdzFLUkw4VEljTmFVa3BhZUlSVGlvMTZERkU5RnpsNlcwMmZ1NU96OW5oWHBXSmhGS0pYVUdOUjU4VUJqeWgyTzkxVWd4NzUyTEE?oc=5",
-            "published": "2026-11-20T14:15:36+09:00",
-            "source": "PR TIMES"
         },
         {
             "company_id": "daiwa_house",
@@ -1241,13 +1283,6 @@
             "source": "YouTube"
         },
         {
-            "company_id": "sekisui_house",
-            "title": "積水ハウスが広島の住宅団地で太陽光活用型のEV路線バス運行：スマートシティー - ITmedia",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VjR3UDJnSzBicUtmZTY1YkVkdGdiSk42VDhtaWxWTWJ6Vld3QlpIN1dOTVl2N1JGdEIxNHRVR096STVjcVRGYWhPYzhrSVgyOHN2OGtDVXg4aHdjbktrcFhvQVVWYnozM2ZPZA?oc=5",
-            "published": "2026-11-19T17:00:00+09:00",
-            "source": "ITmedia"
-        },
-        {
             "company_id": "daiwa_house",
             "title": "奈良県「中央卸売市場」大和ハウスが整備、マルシェや物流施設の併設計画も - 日経クロステック",
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fMk1oNFZvbVBBNUhHbWtkcWN3UWdHYlkzdGN2MGRQUjlaUXlYQjFBN1VsamZPZDlzYUZnTDFoWXFIcE13T3RIQVJha0RPYkNVVzdxOFh3VG9sV0RmR3NGbGk4SXY3eUk?oc=5",
@@ -1267,6 +1302,13 @@
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTZzE1d1RQNGFlYndOaFBnaDBkZ1lWZzFLSEFPVGxpTUZueVlUbmVleHpZOEd4U3hkRUM1ekkyOGs0RGs1dXdpV2Z6UTVwR3hNbXc?oc=5",
             "published": "2026-11-19T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウスが広島の住宅団地で太陽光活用型のEV路線バス運行：スマートシティー - ITmedia",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VjR3UDJnSzBicUtmZTY1YkVkdGdiSk42VDhtaWxWTWJ6Vld3QlpIN1dOTVl2N1JGdEIxNHRVR096STVjcVRGYWhPYzhrSVgyOHN2OGtDVXg4aHdjbktrcFhvQVVWYnozM2ZPZA?oc=5",
+            "published": "2026-11-19T17:00:00+09:00",
+            "source": "ITmedia"
         },
         {
             "company_id": "ichijo_komuten",
@@ -1304,16 +1346,16 @@
             "source": "共同通信PRワイヤー"
         },
         {
-            "company_id": "sekisui_house",
-            "title": "【フェアフィールド・バイ・マリオット 道の駅プロジェクト】アドベンチャーワールドとパートナーシップ契約を締結 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WUWYzeHladFdHRzJ5ZjM5LWVKUlcxWV9lcVJpaXlVSjFsTFQtNks3UjV4SzV2aHlfWUl4bXBINmxsWGVVUnhoQkVGWWRGUnU0WjBuU1M5ZWh3alpJZHR0cGhOb2lla2hidVE?oc=5",
+            "company_id": "daiwa_house",
+            "title": "Smart Made Housing.で「子育てシェアプラン」公開！ - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyajhSd3Jvam1iS2dlMHpFMnRnZTUtRWotaDNPUzRpV05jMDdHWDhDZWZuUU1vdjJrRGJDQ0JpNWF0WnFLTDl5bFVvVDdXbmlfU3ZZdWpuQ0d6aHpEYUI3MXdYVnBGYTJWS0E?oc=5",
             "published": "2026-11-19T13:00:01+09:00",
             "source": "PR TIMES"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "Smart Made Housing.で「子育てシェアプラン」公開！ - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyajhSd3Jvam1iS2dlMHpFMnRnZTUtRWotaDNPUzRpV05jMDdHWDhDZWZuUU1vdjJrRGJDQ0JpNWF0WnFLTDl5bFVvVDdXbmlfU3ZZdWpuQ0d6aHpEYUI3MXdYVnBGYTJWS0E?oc=5",
+            "company_id": "sekisui_house",
+            "title": "【フェアフィールド・バイ・マリオット 道の駅プロジェクト】アドベンチャーワールドとパートナーシップ契約を締結 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WUWYzeHladFdHRzJ5ZjM5LWVKUlcxWV9lcVJpaXlVSjFsTFQtNks3UjV4SzV2aHlfWUl4bXBINmxsWGVVUnhoQkVGWWRGUnU0WjBuU1M5ZWh3alpJZHR0cGhOb2lla2hidVE?oc=5",
             "published": "2026-11-19T13:00:01+09:00",
             "source": "PR TIMES"
         },
@@ -1577,6 +1619,34 @@
             "source": "リヴプラス"
         },
         {
+            "company_id": "daiwa_house",
+            "title": "32歳で中途入社→大和ハウスの社長に…営業未経験で空振り続きの芳井会長に極意を教えた\"意外な師匠\" - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQamVvcV9vdFRCTVcxVEFSLWZTSTFFZWJyb1lmeFdLd2M3blhwWG9lQm0zWEVuaWZkdkdWNjRfT21VU1VxazRNUzM5M05qb1dIdERIWFZCeGJhbVhXZ05yandNNzNmdTNuNktXVi1nVUpJTzVxQXJ0ZEVIUU5ldml4TGpTWHBUSHc0?oc=5",
+            "published": "2026-11-17T17:00:00+09:00",
+            "source": "Yahoo!ニュース"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "32歳で中途入社→大和ハウスの社長に…営業未経験で空振り続きの芳井会長に極意を教えた\"意外な師匠\" - PRESIDENT Online（プレジデントオンライン）",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oV1lyWmptNE9JeHRvcUdFVnYyOWtGNW1zY1YxUy1VN2hnUkxueXN0RG14MTVUTFNRWlRxdjAwdlZQY3BRXzZjLWx3RDEzdnhyU1ZEWV9pRGE?oc=5",
+            "published": "2026-11-17T17:00:00+09:00",
+            "source": "PRESIDENT Online（プレジデントオンライン）"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "32歳で中途入社→大和ハウスの社長に…営業未経験で空振り続きの芳井会長に極意を教えた\"意外な師匠\" - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2J3aUlUX2ZkYmtTUTZxVVFndERnNWpPWkJwTkladUhDd2cwS00xV3pEZDJyYVRDVFBWdmFFSTdURnJaVElWUEJfN1k0Q0ZRaWRodVp4TGh0YnM3RktGZkJ2TUZPR3ppQy1zZzFZMmJ0LUdlaXpXQTNnU0lFcTFhY2RUX0ZYQnBl?oc=5",
+            "published": "2026-11-17T17:00:00+09:00",
+            "source": "Yahoo!ニュース"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "セルフ洗車場にEV急速充電器50kW、「D-Wash武蔵村山」に導入…Terra Chargeと大和ハウスパーキング - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Pd0dvSWh4dHRaNmo0eGpFNFVDSmxWbjh1d1RuZXJlN1ZzUlhRRnBVaWhvbnBWaW56My1JSnVPQUJ2bHgyd2I4dGRJVUZvMXNoSmtGdWdMOU0tSWNCalR3?oc=5",
+            "published": "2026-11-17T17:00:00+09:00",
+            "source": "レスポンス（Response.jp）"
+        },
+        {
             "company_id": "sekisui_house",
             "title": "積水ハウス、5本の樹コンパスで生物多様性の効果を客観評価=呼べる鳥・チョウの種類も把握 - 住宅産業新聞",
             "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwbzdHaXVEdk9FZHNCTzI4OThFRE1CZ0xTRmpTbEZ1ZGstMWJlUFR0Zzh2enN4b0NFRjd0WHRQTlNMR2FWX2xEQVpmMGHSAUxBVV95cUxQcG83R2l1RHZPRWRzQk8yODk4RURNQmdMU0ZqU2xGdWRrLTFiZVBUdGc4dnpzeG9DRUY3dFh0UE5TTEdhVl9sREFaZjBh?oc=5",
@@ -1596,34 +1666,6 @@
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83OC1KRFdzSGVrbmRDOTBSZHBDMXBqWHVDVlAyNGJLMUpzempqZTZVVUdiUTRkZVpBemJXaWt4NFhJZXZrVUlreDdlU09oUkU?oc=5",
             "published": "2026-11-17T17:00:00+09:00",
             "source": "リアルエコノミー"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "32歳で中途入社→大和ハウスの社長に…営業未経験で空振り続きの芳井会長に極意を教えた\"意外な師匠\" - PRESIDENT Online（プレジデントオンライン）",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oV1lyWmptNE9JeHRvcUdFVnYyOWtGNW1zY1YxUy1VN2hnUkxueXN0RG14MTVUTFNRWlRxdjAwdlZQY3BRXzZjLWx3RDEzdnhyU1ZEWV9pRGE?oc=5",
-            "published": "2026-11-17T17:00:00+09:00",
-            "source": "PRESIDENT Online（プレジデントオンライン）"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "32歳で中途入社→大和ハウスの社長に…営業未経験で空振り続きの芳井会長に極意を教えた\"意外な師匠\" - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQamVvcV9vdFRCTVcxVEFSLWZTSTFFZWJyb1lmeFdLd2M3blhwWG9lQm0zWEVuaWZkdkdWNjRfT21VU1VxazRNUzM5M05qb1dIdERIWFZCeGJhbVhXZ05yandNNzNmdTNuNktXVi1nVUpJTzVxQXJ0ZEVIUU5ldml4TGpTWHBUSHc0?oc=5",
-            "published": "2026-11-17T17:00:00+09:00",
-            "source": "Yahoo!ニュース"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "32歳で中途入社→大和ハウスの社長に…営業未経験で空振り続きの芳井会長に極意を教えた\"意外な師匠\" - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2J3aUlUX2ZkYmtTUTZxVVFndERnNWpPWkJwTkladUhDd2cwS00xV3pEZDJyYVRDVFBWdmFFSTdURnJaVElWUEJfN1k0Q0ZRaWRodVp4TGh0YnM3RktGZkJ2TUZPR3ppQy1zZzFZMmJ0LUdlaXpXQTNnU0lFcTFhY2RUX0ZYQnBl?oc=5",
-            "published": "2026-11-17T17:00:00+09:00",
-            "source": "Yahoo!ニュース"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "セルフ洗車場にEV急速充電器50kW、「D-Wash武蔵村山」に導入…Terra Chargeと大和ハウスパーキング - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Pd0dvSWh4dHRaNmo0eGpFNFVDSmxWbjh1d1RuZXJlN1ZzUlhRRnBVaWhvbnBWaW56My1JSnVPQUJ2bHgyd2I4dGRJVUZvMXNoSmtGdWdMOU0tSWNCalR3?oc=5",
-            "published": "2026-11-17T17:00:00+09:00",
-            "source": "レスポンス（Response.jp）"
         },
         {
             "company_id": "sekisui_heim",
@@ -1836,13 +1878,6 @@
             "source": "株探"
         },
         {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業 (1911) の株価・株式 - QUICK Money World",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80cjdjMFZvWnA1ZlBwSTZwVU9ZVFotam02RUx6NW1FVlFkWGw5cW1Rdk5JVkd3X2dDYVJsTmt4TFF6bVpVVnU5VGdtVjhuaVE1ZkQ2cml1bw?oc=5",
-            "published": "2026-11-16T17:00:00+09:00",
-            "source": "QUICK Money World"
-        },
-        {
             "company_id": "sekisui_house",
             "title": "岐阜造園がカイ気配スタート、積水ハウスによるＴＯＢ価格２７７０円にサヤ寄せ - 株探",
             "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kQVNTc2J0dGZ5eGpaWlo1RUFfUVlib1k4TS1sUmZncGRqRzhTbjlnaXN1NkcyTmgzLXRheDB2Q3oxYVBCTEhmYVUtRldWUlpCMEZBRGdFVmNQSmtBRDlkQg?oc=5",
@@ -1855,6 +1890,13 @@
             "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LSnhaTllkbDR3Z3YwUDgxWmwwWFR6MnJFZEFDeERWUFBvaFZEYnpzRGF3Q3JJYV9mWmNZWjFFSXF4a0FncWlfdDZIck0tRmxmdnAxOUl5S3RkdFZfMGc?oc=5",
             "published": "2026-11-16T17:00:00+09:00",
             "source": "新潟日報"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業 (1911) の株価・株式 - QUICK Money World",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80cjdjMFZvWnA1ZlBwSTZwVU9ZVFotam02RUx6NW1FVlFkWGw5cW1Rdk5JVkd3X2dDYVJsTmt4TFF6bVpVVnU5VGdtVjhuaVE1ZkQ2cml1bw?oc=5",
+            "published": "2026-11-16T17:00:00+09:00",
+            "source": "QUICK Money World"
         },
         {
             "company_id": "sekisui_heim",
@@ -2130,18 +2172,18 @@
             "source": "静岡新聞DIGITAL"
         },
         {
-            "company_id": "sekisui_house",
-            "title": "岐阜造園、完全子会社に 積水ハウスがＴＯＢへ - 岐阜新聞デジタル",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wQ0JmWjRXWXZPbEVWd18ySXp2QWdxeDhObW9YLTB1UHg4aGxzN0Z5bTRIVFBLckQzZ29fRThsdUladGp6RXRZeWNwVTFURTQyNm02d25R?oc=5",
-            "published": "2026-11-14T17:00:00+09:00",
-            "source": "岐阜新聞デジタル"
-        },
-        {
             "company_id": "daiwa_house",
             "title": "大和ハウス工業、米国テキサス州フォートベンド郡で物流施設開発プロジェクトを着工 - オートメーション新聞WEB",
             "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iUktOVDlvYzg1Y1k5Y0xhd21xdDgzTEliTHlDU2FZR01Ic0NmQlJWUURVU28wZ2R2QUt1M0dvTGlaMFFaTHl3VXREM25lVE4xZFpCY0hDLWV1Zw?oc=5",
             "published": "2026-11-14T17:00:00+09:00",
             "source": "オートメーション新聞WEB"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "岐阜造園、完全子会社に 積水ハウスがＴＯＢへ - 岐阜新聞デジタル",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wQ0JmWjRXWXZPbEVWd18ySXp2QWdxeDhObW9YLTB1UHg4aGxzN0Z5bTRIVFBLckQzZ29fRThsdUladGp6RXRZeWNwVTFURTQyNm02d25R?oc=5",
+            "published": "2026-11-14T17:00:00+09:00",
+            "source": "岐阜新聞デジタル"
         },
         {
             "company_id": "ichijo_komuten",
@@ -2221,41 +2263,6 @@
             "source": "日本経済新聞"
         },
         {
-            "company_id": "sumitomo_forestry",
-            "title": "住まいの歴史を受け継ぐ「住友林業のリフォーム」 新聞広告で伝える豊かな暮らし - 朝日新聞 Business Hub",
-            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNQkgzUnhOcEctd2RYSzdsZUFYUjZmaXplVkhYQjJQOGtmWWRYOHZqR1I2VHBzVW4wcFlVbGVBdEk3WDR1RXIwdHQ0Y3QzMktBeGpYcGp4ZF9nNkpBUzFMQWp5VFBsUQ?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "朝日新聞 Business Hub"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業、新築時から建物内外の緑を総合提案 - 最新不動産ニュースサイト「R.E.port」",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93QWdDWjRsVVRRc1ZqcnU0ajRlREdmSm9GTkxxWmkzRTlGNW9EekJsY2RSSzJZdGJwY09kS29PblVzbllNTmxROVplTGJJNmI4Y2Q2VkhmTkhSQ1Vq?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "最新不動産ニュースサイト「R.E.port」"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "岐阜造園[1438]：その他の関係会社である積水ハウス株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96UGVfY0FSMTZtcm1QUHZNUDRFY1JhNmdEWmxueW5NejRMMHdiWXVYT2kzVFlMQ0dhNU1XbHpLdzNXM2ZQVzBxbjNGb1NPRlVMdVozbktxVnpyVUwxSXdxLVJyRk9iZ0ZEWGc?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "日本経済新聞"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス(株)【1928】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45dUltc2lDMU9vX2JOSlVwX08zRDlBR3BTN055Y1BGcXlJN3MwbmkwS2V4TWMtaFd5cThzSWMzUzhhcW82UHpzUFFIcTZNMVRvaUFuRWdHVjBVWVlN?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス[1928]：株式会社岐阜造園（証券コード：1438）に対する公開買付けの開始に関するお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YelNNWmM5T3dzVnlBTVFBTVhuN0xydEZzbVluM3gzcXBjTGRpSWxMS0lHR0Y0VHJLTnNvTGZSZ3Zwa1UzWTU2bS1OZ1BuTjFBVlRvMnhlY0xtbmFJQks1WUdhY0tSTnpna1E?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "日本経済新聞"
-        },
-        {
             "company_id": "daiwa_house",
             "title": "初の6兆円台へ…大和ハウスが通期売上高を上方修正、けん引事業は？ - ニュースイッチ by 日刊工業新聞社",
             "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Sa1N2NHpRMkV3YnFwa2M0QTJUQjgyZ0hHeUdIQVlTT0NtSC1oVGV6MW8wbXVoUHEza2NoVTFwU0pGZw?oc=5",
@@ -2305,6 +2312,41 @@
             "source": "Yahoo!ニュース"
         },
         {
+            "company_id": "sekisui_house",
+            "title": "岐阜造園[1438]：その他の関係会社である積水ハウス株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96UGVfY0FSMTZtcm1QUHZNUDRFY1JhNmdEWmxueW5NejRMMHdiWXVYT2kzVFlMQ0dhNU1XbHpLdzNXM2ZQVzBxbjNGb1NPRlVMdVozbktxVnpyVUwxSXdxLVJyRk9iZ0ZEWGc?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "日本経済新聞"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス(株)【1928】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE45dUltc2lDMU9vX2JOSlVwX08zRDlBR3BTN055Y1BGcXlJN3MwbmkwS2V4TWMtaFd5cThzSWMzUzhhcW82UHpzUFFIcTZNMVRvaUFuRWdHVjBVWVlN?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス[1928]：株式会社岐阜造園（証券コード：1438）に対する公開買付けの開始に関するお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YelNNWmM5T3dzVnlBTVFBTVhuN0xydEZzbVluM3gzcXBjTGRpSWxMS0lHR0Y0VHJLTnNvTGZSZ3Zwa1UzWTU2bS1OZ1BuTjFBVlRvMnhlY0xtbmFJQks1WUdhY0tSTnpna1E?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "日本経済新聞"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "住まいの歴史を受け継ぐ「住友林業のリフォーム」 新聞広告で伝える豊かな暮らし - 朝日新聞 Business Hub",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNQkgzUnhOcEctd2RYSzdsZUFYUjZmaXplVkhYQjJQOGtmWWRYOHZqR1I2VHBzVW4wcFlVbGVBdEk3WDR1RXIwdHQ0Y3QzMktBeGpYcGp4ZF9nNkpBUzFMQWp5VFBsUQ?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "朝日新聞 Business Hub"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業、新築時から建物内外の緑を総合提案 - 最新不動産ニュースサイト「R.E.port」",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93QWdDWjRsVVRRc1ZqcnU0ajRlREdmSm9GTkxxWmkzRTlGNW9EekJsY2RSSzJZdGJwY09kS29PblVzbllNTmxROVplTGJJNmI4Y2Q2VkhmTkhSQ1Vq?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "最新不動産ニュースサイト「R.E.port」"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "積水化学工業住宅カンパニー、GX ZEH対応の戸建て新商品を発売=創蓄容量の最適提案も - 住宅産業新聞",
             "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53dkRQanV6NlBDbUYyTjhFdXVCYU9VRDYzdWwtbVMyTlk4elR6d0oyWEk3SXd2U2lBNFMtbTVSVGVYeFpwRlBwQTBXU0HSAUxBVV95cUxOd3ZEUGp1ejZQQ21GMk44RXV1QmFPVUQ2M3VsLW1TMk5ZOHpUendKMlhJN0l3dlNpQTRTLW01UlRlWHhacEZQcEEwV1NB?oc=5",
@@ -2320,13 +2362,6 @@
         },
         {
             "company_id": "hebel_haus",
-            "title": "森組－買い気配 旭化成ホームズが1株564円でTOB 上場廃止へ - TradingView",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oUTNTcVBGcEdMZTVQeURNeUVqN09md3ltWFdvSU0yenRlYzRsYVlaTlB6Rlpxa0JJRFZzWUVyVkZkVmxURFRHaURXUWJpZi1QcUx4XzdBZF9CUl9OTndXVC11c3NIYXZHX3JqLVRTTQ?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "TradingView"
-        },
-        {
-            "company_id": "hebel_haus",
             "title": "旭化成ホームズと清水総合開発 新富１丁目にホテル - 建通新聞",
             "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTS1RbTQ5MlBRQldvLVcwdVBjR0NOeTdzRE1oMllrTEI0NnRpUThfUmttM2xXSVNlemNxRzMtTGJFSmNxdnJxbDUweHFGVm9XaTRsYUNJNUFFcWtMMWtJUDRqSndrdk0tajBXY1Mtb1o3ejdDODNOVnJ4Z0owY1NHOQ?oc=5",
             "published": "2026-11-13T17:00:00+09:00",
@@ -2338,6 +2373,13 @@
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0taVnduWm1od2t3UjY0QVVDY0dEanJ2U1J5Y081NDJGR1BhN0tkbXZISm41S01GblZVdWszVHVtbXhoREptSGVBUEJ6em5MZDJWVmZsTEZ2THJlUFRITTVRRC1iajUwZmZTdUliYV96N092ZXAyQjI3WXhHMm5EdUsySGtKbW8?oc=5",
             "published": "2026-11-13T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "森組－買い気配 旭化成ホームズが1株564円でTOB 上場廃止へ - TradingView",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oUTNTcVBGcEdMZTVQeURNeUVqN09md3ltWFdvSU0yenRlYzRsYVlaTlB6Rlpxa0JJRFZzWUVyVkZkVmxURFRHaURXUWJpZi1QcUx4XzdBZF9CUl9OTndXVC11c3NIYXZHX3JqLVRTTQ?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "TradingView"
         },
         {
             "company_id": "daiwa_house",
@@ -2410,16 +2452,16 @@
             "source": "遊都総研"
         },
         {
-            "company_id": "sumitomo_forestry",
-            "title": "住まいと緑のトータル提案「PRIME GREEN (プライムグリーン)」を開始 ～インテリアグリーンのサブスクサービスを導入し、四季の移ろいを愉しむ住環境の提案を推進～ - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQUdUVS0weU9lUXBnaXlsVWo3SUNySl9xQ0xyWXU0N1Bia2NDbEFNUGdTLTNQNG1PN1pEeVpuSTFibmYyY0ZKOVZ1cnNuQVZ0dFFmOVNORFZHRFFnSTJROWQ0SElpMkVzcHc?oc=5",
+            "company_id": "daiwa_house",
+            "title": "大腸がんスクリーニングAI検査を提供する「Boston Medical Sciences」に出資(ニュースレター) - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYUNKYVFobTFoY3JFUXh1RWlBUlpzY3dtUkprN0pjdEpxUGZuZmVlNjd1UHBYakQyNWNqTVdzeGFrLWdNUC1uYUpRNHZSNWZlRnJGNjZvU3paTFRBSUpGTUFGa3h2Q1UtdkE?oc=5",
             "published": "2026-11-13T10:00:02+09:00",
             "source": "PR TIMES"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "大腸がんスクリーニングAI検査を提供する「Boston Medical Sciences」に出資(ニュースレター) - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYUNKYVFobTFoY3JFUXh1RWlBUlpzY3dtUkprN0pjdEpxUGZuZmVlNjd1UHBYakQyNWNqTVdzeGFrLWdNUC1uYUpRNHZSNWZlRnJGNjZvU3paTFRBSUpGTUFGa3h2Q1UtdkE?oc=5",
+            "company_id": "sumitomo_forestry",
+            "title": "住まいと緑のトータル提案「PRIME GREEN (プライムグリーン)」を開始 ～インテリアグリーンのサブスクサービスを導入し、四季の移ろいを愉しむ住環境の提案を推進～ - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EQUdUVS0weU9lUXBnaXlsVWo3SUNySl9xQ0xyWXU0N1Bia2NDbEFNUGdTLTNQNG1PN1pEeVpuSTFibmYyY0ZKOVZ1cnNuQVZ0dFFmOVNORFZHRFFnSTJROWQ0SElpMkVzcHc?oc=5",
             "published": "2026-11-13T10:00:02+09:00",
             "source": "PR TIMES"
         },
@@ -2464,13 +2506,6 @@
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IN2RqRDRjZTRBRVZMOE5ud1JncFk3MVRuVlA2RHlCMW0tZS1YU25VbUZaRE9reUJVRl9CVGFoWERCUG5pd1JFaVlCQlNxLXlrVGgyVTNHT2pIRnN5?oc=5",
             "published": "2026-11-13T01:20:22+09:00",
             "source": "YouTube"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "大和ハウス、「静岡」駅近くにホテル開業 | 業界関連ニュース | 東京都宅建協会 全宅保証協会東京本部 - 東京都宅建協会",
-            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjVWVCYUR4RXlGN29IYlFRUnpQTE0wU3ctRkhJbFBhaDQwb0x3V3RVcHRsS21FOTVrZDNUMXI3emZrTGFQd1FxZDJaM200M2JFTk5ITU1XYw?oc=5",
-            "published": "2026-11-13T00:46:31+09:00",
-            "source": "東京都宅建協会"
         },
         {
             "company_id": "hebel_haus",
@@ -2529,13 +2564,6 @@
             "source": "中国新聞デジタル"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "富山の24階建てタワマン13日から販売、最高1.9億円 大和ハウスなど - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNkFDbkhBZ0tiWFpmWTRhbHRYMlVya0FuRHNwQ0RNc2t2eFJRM3dFa3h6MlFnYWRlVVN1VTJYZl9XUWdYaHFNd0UzVVZRZFdVb2xVRExBNnlUSk5PbTJXQ2x0MXlzZEFHWWpJcg?oc=5",
-            "published": "2026-11-12T19:30:00+09:00",
-            "source": "日本経済新聞"
-        },
-        {
             "company_id": "hebel_haus",
             "title": "◎旭化成ホームズ、森組を完全子会社化 - 時事通信ニュース",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55X0VaaV80c0Q0eE5GTjdFSk1nN1o3UmE4RTEtVjZaVk1mTU9tS0d6Nk1zLTg0eHdRMDI5a0cyZERzdW40a0Vud3lESGdOODczeXYzbA?oc=5",
@@ -2551,17 +2579,17 @@
         },
         {
             "company_id": "hebel_haus",
-            "title": "旭化成[3407]：当社子会社（旭化成ホームズ株式会社）による株式会社森組株式（証券コード：1853）に対する公開買付けの開始に関するお知らせ 2026年11月12日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUmpBZ2J4U2pHUkRIcmNDdkN2NGxsREh2bjEySWx6Mmhhall0NkxqWHVKWHdtdTN1LUVmaTlvSnNPX0VLdE9vR3B5NTRQeWRubXJQaGgyZkU5azJRNXUxQ0swX2dtNmhuS0E?oc=5",
-            "published": "2026-11-12T18:00:00+09:00",
-            "source": "日本経済新聞"
-        },
-        {
-            "company_id": "hebel_haus",
             "title": "旭化成ホームズ、森組にTOB 1株564円で完全子会社化 - 株式会社電力シェアリング",
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KeHd2ZWh4VnhWUGxtNHEwOHk0NDA1NVdEWl9fd3ptYkJfN09pVUptT282WGNCWnJaRF8ya0RCR0xYSWlqWV93bHlJM2ppTXNrTWd4STdfbThRUFc4?oc=5",
             "published": "2026-11-12T18:00:00+09:00",
             "source": "株式会社電力シェアリング"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "旭化成[3407]：当社子会社（旭化成ホームズ株式会社）による株式会社森組株式（証券コード：1853）に対する公開買付けの開始に関するお知らせ 2026年11月12日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUmpBZ2J4U2pHUkRIcmNDdkN2NGxsREh2bjEySWx6Mmhhall0NkxqWHVKWHdtdTN1LUVmaTlvSnNPX0VLdE9vR3B5NTRQeWRubXJQaGgyZkU5azJRNXUxQ0swX2dtNmhuS0E?oc=5",
+            "published": "2026-11-12T18:00:00+09:00",
+            "source": "日本経済新聞"
         },
         {
             "company_id": "hebel_haus",
@@ -2593,17 +2621,17 @@
         },
         {
             "company_id": "sekisui_house",
-            "title": "積水ハウス、令和8年度「新エネ大賞」において新エネルギー財団会長賞を受賞 ‐入居者売電方式による賃貸住宅「シャーメゾンZEH」の普及促進が評価‐ - 共同通信PRワイヤー",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16TmdDdDhZX1NaMXhRWkRLbHNKNDk2TEhWMW54M0hXNGhJMWVYTWNHclVSSlJwRlRiYldvNGFFR2t0TnhYcFVvR2pHRlBlZnNPOE02OG11TEN0WkE?oc=5",
-            "published": "2026-11-12T17:00:00+09:00",
-            "source": "共同通信PRワイヤー"
-        },
-        {
-            "company_id": "sekisui_house",
             "title": "レノボ、積水ハウス イノコム、ヨークHDが探る「AIO／GEOの本質」 12月9日「AIマーケティングカンファレンス」でセッション決定【参加企業募集中】 - Agenda note (アジェンダノート)",
             "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55bGZHUF9tb05RNG1WajlLQVV4d2xabnVWSkNFekQtWEdwOXZ4X0UzVmNjWkh3d0ZJMUpUT3pZem5NTnZQYU9vbnRLNkZBcFpCOENWU3ZhRW81b1VXaFE?oc=5",
             "published": "2026-11-12T17:00:00+09:00",
             "source": "Agenda note (アジェンダノート)"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス、令和8年度「新エネ大賞」において新エネルギー財団会長賞を受賞 ‐入居者売電方式による賃貸住宅「シャーメゾンZEH」の普及促進が評価‐ - 共同通信PRワイヤー",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16TmdDdDhZX1NaMXhRWkRLbHNKNDk2TEhWMW54M0hXNGhJMWVYTWNHclVSSlJwRlRiYldvNGFFR2t0TnhYcFVvR2pHRlBlZnNPOE02OG11TEN0WkE?oc=5",
+            "published": "2026-11-12T17:00:00+09:00",
+            "source": "共同通信PRワイヤー"
         },
         {
             "company_id": "sekisui_house",
@@ -2632,13 +2660,6 @@
             "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5INnZyTU8wdGgzMndNdHAyNDZ3MjE4U1kzeFJNMlB1NENSdWhaNnZxYWxsWTlOOE90U2R1UWhKTWhPX0dhbjZVOWw2akxFNWpDT3ZVZVhsVlVlUQ?oc=5",
             "published": "2026-11-12T17:00:00+09:00",
             "source": "株式会社共同通信社"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "生成AI利用で親子の会話が減る？ 積水ハウスが4,500人に調査 - こどもとIT",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNVkxqWFJ1NmpKUUwzR1lVaFZxOE5ZVTNkdFExbm1xMHZKNlJYTElIalRTdEYtWmxLdFpTX2xLYzhTYm5Nb28tSVpCTF9ZVWRZQ1NwQ3NfeGNRN1MxTF9TWXZQUV8?oc=5",
-            "published": "2026-11-12T17:00:00+09:00",
-            "source": "こどもとIT"
         },
         {
             "company_id": "sekisui_heim",
@@ -2681,27 +2702,6 @@
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NU2FLUkpTYktZTWpIbDRVdERzd0k5YmRRa2tZTXhsakVtdk1odmpEektMazI1MF9DR2h0QTRaenhQbktfYnRSdkNENG5MVlV4T3Q2cUtHZUVaZkdBSHAxNHc5aGFmZlU?oc=5",
             "published": "2026-11-12T15:04:48+09:00",
             "source": "山陽新聞"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "河北新報社 ビズラボ 河北経済研究所 - 河北新報オンライン",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QdE9GemlnT3dibHJJNzJERTFoQUw5cW91RjVqMFpoR0xlX0pfUnZlQ3ZoNnd5V01EaWxZWG0yOFhFWmhQTkFZXzF1MGdSUU1oa2VWWmh5Y0E2dUJONVZqQ2tIbklyZllGak1SZ1hB?oc=5",
-            "published": "2026-11-12T13:38:48+09:00",
-            "source": "河北新報オンライン"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス、令和8年度「新エネ大賞」において新エネルギー財団会長賞を受賞 ‐入居者売電方式による賃貸住宅「シャーメゾンZEH」の普及促進が評価‐ - Digital PR Platform",
-            "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1zMkZLZWpRMm1EUXdBbXYyWWRoMG1RWExVMmVJS3RiWDdENFY2LWdGT1NpaUhfQXNQYjhhZkRZdGVkcFU?oc=5",
-            "published": "2026-11-12T13:33:49+09:00",
-            "source": "Digital PR Platform"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス、令和8年度「新エネ大賞」において新エネルギー財団会長賞を受賞 ‐入居者売電方式による賃貸住宅「シャーメゾンZEH」の普及促進が評価‐ - 千葉テレビ放送株式会社",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwcjFjM1JndjlCQUE1VmxaaENLLVdNbXZWX2RMSjFCc3lvRlE3eTNQUDlhZllMbXNmRjF2SUVQSHFEWVF3dmd3R2dZaEk3MTYzbUZZN3E2OFhUbEdaNFhF?oc=5",
-            "published": "2026-11-12T12:35:22+09:00",
-            "source": "千葉テレビ放送株式会社"
         },
         {
             "company_id": "sumitomo_forestry",
