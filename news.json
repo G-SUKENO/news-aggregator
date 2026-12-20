@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-20T09:24:24.415464+09:00",
+    "generated_at": "2026-12-20T14:51:54.647830+09:00",
     "articles": [
         {
             "company_id": "misawa_home",
@@ -23,6 +23,13 @@
             "source": "株探"
         },
         {
+            "company_id": "daiwa_house",
+            "title": "信用残ランキング【売り残増加】 すかいらーく、大和ハウス、ＳＢＧ (2026年12月20日掲載) - ライブドアニュース",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ybWVMN3VwbS10eHUzUFI2RFBOdFExb1BZdGJ1QURTY2cxS1RNazhGTXVmdHNLcHpKYnd4TUM4NjRvbmVRM1JucjlITlpPc1V1d0hNNEVnT091QWpNZkE?oc=5",
+            "published": "2026-12-20T08:15:00+09:00",
+            "source": "ライブドアニュース"
+        },
+        {
             "company_id": "panasonic_homes",
             "title": "パナソニックホームズ施工！表面利回り4.23％ - 健美家",
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZFNBaER6UnVHWjFmMmwtTm9fU3o5WDJMY0VyOGZaWGxnQnVlYU9kN194SFI5T0N1YUFhbmNPMlc1MUFndW93d2NKd3lWNXhQOFRjM3V0T0t1eF9QNTlPV0Rrem1ZcVV1blJvb24zbGM?oc=5",
@@ -34,6 +41,13 @@
             "title": "「ASMACI多賀城開発事業」宅地造成工事に着手（ミサワホーム株式会社 プレスリリース） - 財経新聞",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3WUhrZHh5QkhrQmJlczQ1b01YUThjcnhvbGxfU1NPWG44Ul90RG9CZk0xM3NYRTJLbFA4c0QxYVA5RlJtbWpOc2lkay01dWVKQXBIZQ?oc=5",
             "published": "2026-12-19T23:11:20+09:00",
+            "source": "財経新聞"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "既存ヘーベルハウスに付加価値を加えた買取再販事業 第一弾物件を東京都目黒区で販売開始 - 財経新聞",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50b0J1OUx2MGhyb2VFSlI5VHVlSDllRE15eEdmVXpNejhPX2JZbzJOdzdxc3VfVlNWMmZ5TWZ1Rk04S29CQU1Bd2ZXX1c2bTJNVWFRNw?oc=5",
+            "published": "2026-12-19T22:33:53+09:00",
             "source": "財経新聞"
         },
         {
@@ -177,6 +191,13 @@
             "source": "観光経済新聞"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ、買取再販事業を本格化=目黒の第1号物件の販売を開始 - 住宅産業新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6WTA0dTBrUFlwdGo5ZDdyd0tZQkpFalRKeWNUMmU2MEZCX2JXMWVIaEpPSDJkcTd1NUl1OVZ5VmxmSjRRUUktcWxuX0bSAUxBVV95cUxQelkwNHUwa1BZcHRqOWQ3cndLWUJKRWpUSnljVDJlNjBGQl9iVzFlSGhKT0gyZHE3dTVJdTlWeVZsZko0UVFJLXFsbl9G?oc=5",
+            "published": "2026-12-18T08:13:20+09:00",
+            "source": "住宅産業新聞"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "群馬セキスイハイム、フラッグシップ商品「ELVIA」のモデル棟を開設 - 住宅産業新聞",
             "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByem5XLW15NV9GWHFieVVWS21lWkFYMDBVSUQwemVqMnpaVWd3WFlweHVBeDNGYzJDeHgyaHB0OXFhSm5DN0NWeTRIelXSAUxBVV95cUxQcnpuVy1teTVfRlhxYnlVVkttZVpBWDAwVUlEMHplajJ6WlVnd1hZcHh1QXgzRmMyQ3h4MmhwdDlxYUpuQzdDVnk0SHpV?oc=5",
@@ -191,16 +212,16 @@
             "source": "住宅産業新聞"
         },
         {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズ、買取再販事業を本格化=目黒の第1号物件の販売を開始 - 住宅産業新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6WTA0dTBrUFlwdGo5ZDdyd0tZQkpFalRKeWNUMmU2MEZCX2JXMWVIaEpPSDJkcTd1NUl1OVZ5VmxmSjRRUUktcWxuX0bSAUxBVV95cUxQelkwNHUwa1BZcHRqOWQ3cndLWUJKRWpUSnljVDJlNjBGQl9iVzFlSGhKT0gyZHE3dTVJdTlWeVZsZko0UVFJLXFsbl9G?oc=5",
-            "published": "2026-12-18T08:13:20+09:00",
-            "source": "住宅産業新聞"
-        },
-        {
             "company_id": "misawa_home",
             "title": "ミサワホームの保有銘柄一覧 - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HQ2NWMlZZQUZGY2pLZ01ZT2V0dUVOWWdWcWhybm9NRThZVk0zbVJNbmtfTDlBc1NwZ0t3RFBGU0FfcFVPdDR5LUNDVEVwcmJ4dGdfVU5Rc25QdDQ?oc=5",
+            "published": "2026-12-18T08:04:43+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "misawa_home",
+            "title": "日本マスタートラスト信託銀行(ミサワホーム退職給付信託口)の保有銘柄一覧 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vd3ZKTEFieXVlN0U5R0dsQXR5UFNadXBiR2s3S1k2bEFyUHVrQmdWY29DTUJKa3ZvcXZuQ0hVYXZWejByVHRXVEhnamhUcUJVOTg2c1dOMElxeUdM?oc=5",
             "published": "2026-12-18T08:04:43+09:00",
             "source": "Yahoo!ファイナンス"
         },
@@ -215,6 +236,13 @@
             "company_id": "sekisui_house",
             "title": "積水ハウスの保有銘柄一覧 - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZVNDTW1qMXdyYm5EM25SNXZKT1hVTDNMMk4ycVRHbTZoRTZtUk9aNUZ2bWlTUkJPY0JIMGppMVhFWnRSTWJsbC1XdVlxYWRQTUpUWmNqS2R2M2c?oc=5",
+            "published": "2026-12-18T08:04:43+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "積水化学工業の保有銘柄一覧 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRHFfMTlna1BrYlUwWldmdkEzQ2NOMmtEaGdsYm9HN0RBMEgyaHhzdVVBTVFSbVpuOElsMzV6T1JLR3VoSzd6MFpWU3RXSFB3c3FqWjRMTGtHZVE?oc=5",
             "published": "2026-12-18T08:04:43+09:00",
             "source": "Yahoo!ファイナンス"
         },
@@ -277,14 +305,14 @@
         {
             "company_id": "misawa_home",
             "title": "富良野にヴィラ型宿泊施設オープン/ミサワホーム、楽天ステイ - 建設通信新聞Digital",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ObXZBR0N5WTVpZnNNR1I3bE5NTkw1QmdUN0NScjE5TlpZcG1Ia1FBU1hockI4Q2sxb1NtTGZkLUN0eURqOFNka3ZMc2ZJNUI3?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TUEhibC04YWhGcVFkV0RLcEF4cFBuWk5sNFpra000UUt1OVhXeXlPd3JWS09hYV9LamR3UXBXMVdmWk9Yb291VHZTVEN6SnJVZ1FybTlfX1Y?oc=5",
             "published": "2026-12-18T04:55:00+09:00",
             "source": "建設通信新聞Digital"
         },
         {
             "company_id": "misawa_home",
             "title": "富良野にヴィラ型宿泊施設オープン/ミサワホーム、楽天ステイ - 建設通信新聞Digital",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TUEhibC04YWhGcVFkV0RLcEF4cFBuWk5sNFpra000UUt1OVhXeXlPd3JWS09hYV9LamR3UXBXMVdmWk9Yb291VHZTVEN6SnJVZ1FybTlfX1Y?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ObXZBR0N5WTVpZnNNR1I3bE5NTkw1QmdUN0NScjE5TlpZcG1Ia1FBU1hockI4Q2sxb1NtTGZkLUN0eURqOFNka3ZMc2ZJNUI3?oc=5",
             "published": "2026-12-18T04:55:00+09:00",
             "source": "建設通信新聞Digital"
         },
@@ -494,6 +522,13 @@
         {
             "company_id": "sekisui_heim",
             "title": "介護ソフト「ケア樹」、積水化学工業「ANSIEL™（アンシエル）」とデータ連携開始 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BcFlfLVpmT0xrMFNDeFVmYmdmbFNnOGRMTTNNM0ZJZHg2WjJxdzJsaEZ6d19ueGNaZWJmeTBVZmlfNXdseE5tU19jSkpPYy13cFBpTkxVQXNTLW9ibTFkOUx4YmNpcDFXa29N?oc=5",
+            "published": "2026-12-16T11:00:06+09:00",
+            "source": "PR TIMES"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "介護ソフト「ケア樹」、積水化学工業「ANSIEL™（アンシエル）」とデータ連携開始 - PR TIMES",
             "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kWHRCYV93RkJtcWNCQ3kwMGVDWVJac0JEaFMtMmp5S2NtZUh1T1owSHllb1NnMS05amVaWmZ1MkFFYkxzemJFcmtiaVZVc21EcXU4NUstcmVDdnhCeTFqdlJNRWtqLUVKUnc?oc=5",
             "published": "2026-12-16T11:00:06+09:00",
             "source": "PR TIMES"
@@ -525,20 +560,6 @@
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaOG5BT1pITGhXMWJBNEtubmU0dUpBTS1VNWV3Q1BkUDFJZUJUeGdWakNyNjRiZHAtNEFLMS1Eb0g5X2VOTnZhdXFhaGRwalA3T2c?oc=5",
             "published": "2026-12-16T09:10:38+09:00",
             "source": "住宅新報"
-        },
-        {
-            "company_id": "misawa_home",
-            "title": "日本マスタートラスト信託銀行(ミサワホーム退職給付信託口)の保有銘柄一覧 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vd3ZKTEFieXVlN0U5R0dsQXR5UFNadXBiR2s3S1k2bEFyUHVrQmdWY29DTUJKa3ZvcXZuQ0hVYXZWejByVHRXVEhnamhUcUJVOTg2c1dOMElxeUdM?oc=5",
-            "published": "2026-12-16T08:04:27+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業の保有銘柄一覧 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRHFfMTlna1BrYlUwWldmdkEzQ2NOMmtEaGdsYm9HN0RBMEgyaHhzdVVBTVFSbVpuOElsMzV6T1JLR3VoSzd6MFpWU3RXSFB3c3FqWjRMTGtHZVE?oc=5",
-            "published": "2026-12-16T08:04:27+09:00",
-            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "hebel_haus",
@@ -1494,6 +1515,13 @@
         },
         {
             "company_id": "sekisui_house",
+            "title": "積水ハウス社長に大村泰志氏 ９年ぶり、経営体制強化 - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRHdpQ1lMcTJ4cVFmSmRWek53WWlHeXhEZkZEcklxa2ZDbElPMFA4Ump4UVRRUGxTT253T3NmUGx0MDVVRTQxVkpGcUx0LXdvM3hFalh5em82NzY5LWRfUFpKMGxGN2J0dGlHWk9NVTRHQU1TZ2dHOVV0a1Y?oc=5",
+            "published": "2026-12-10T17:00:00+09:00",
+            "source": "山陽新聞"
+        },
+        {
+            "company_id": "sekisui_house",
             "title": "積水ハウス社長に大村泰志氏 27年2月昇格 仲井嘉浩氏は会長に 9年ぶりトップ交代（産経新聞） - Yahoo!ニュース",
             "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPUE43SXVQbTgxVjJmb2FreFI1dzlrOE12R3dJalNCWUk3aHktc1h3UGVEc2p0bXkwejVvQjZJT2ZPVUV3Mnc0NExydmMwSF9qX3A5cDVLYS10blZOcG5mSUFTLXFVTzNnVVZaa2pVV3BwWWIxUkpXcUpQc21XY2s?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
@@ -1501,17 +1529,17 @@
         },
         {
             "company_id": "sekisui_house",
-            "title": "積水ハウス社長に大村泰志氏 ９年ぶり、経営体制強化 - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zbTktY2g5Q3FRSzRIWVVEU2FIVGU4dzlZdHpicklVaGtWWkwxMW9ZcFlDMURBbUIxbkxXUWo4TktfVWpHOWpWMEVhdFVPdFl6RXBrdlBZME42WEE?oc=5",
-            "published": "2026-12-10T17:00:00+09:00",
-            "source": "山陽新聞"
-        },
-        {
-            "company_id": "sekisui_house",
             "title": "積水ハウスが一進一退、第３四半期累計で営業益が大幅増も通期見通し上方修正には至らず - 株探",
             "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PcXpscnJGbVlmQXV3OFdYelFFX211UDVsSTBTcG1jVDc3ekluSGljdEVhejAwbG52X3ZuOUN3aHN4Skg3emRrUlpFbjJDWl83NG80WTlyX0ZNV0FiTDJqQg?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
             "source": "株探"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス社長に大村泰志氏 ９年ぶり、経営体制強化 - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zbTktY2g5Q3FRSzRIWVVEU2FIVGU4dzlZdHpicklVaGtWWkwxMW9ZcFlDMURBbUIxbkxXUWo4TktfVWpHOWpWMEVhdFVPdFl6RXBrdlBZME42WEE?oc=5",
+            "published": "2026-12-10T17:00:00+09:00",
+            "source": "山陽新聞"
         },
         {
             "company_id": "sekisui_house",
@@ -1759,13 +1787,6 @@
             "source": "下野新聞社"
         },
         {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス社長に大村泰志氏 9年ぶり、経営体制強化（共同通信） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iZl9HVXNKaW80MTlINGtSNHVjT2doYVRvem0xSGNXenhtNXBqYXRmUWc4VEh6aXZoWFhoV3BPUjlLaHpNNkRGZGRSLTYwdDNJbWFhNHNFdEc3d0FKZWxpRUczQXAtMGF2Y2U1Wk9taFFjQW5qby1tQkkwUzlSV0k?oc=5",
-            "published": "2026-12-10T13:04:48+09:00",
-            "source": "Yahoo!ニュース"
-        },
-        {
             "company_id": "misawa_home",
             "title": "ミサワホームが2026年度グッドデザイン賞で6点受賞、37年連続受賞を達成 - Dellows News",
             "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQ2FENWJ0cFprbUhtTDJvUHZsREhwZ1c3cFVvYjhGQnBTczdhQVRIX3R1M1FyQU5SZnhVcExCazRSX1Fscml2Z0ZqOVpyWU5keEVyTG1oMVoyQ29fMHBIQ1RfZU9UaXlY?oc=5",
@@ -1871,6 +1892,13 @@
             "source": "estie"
         },
         {
+            "company_id": "daiwa_house",
+            "title": "柱･梁･壁に耐火被覆､工期3割削減…大和ハウスが吹き付けロボ小型化…｢業界最小･最軽量を実現した｣ (ニュースイッチ) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWhnQlNheEtIcjl0X1ljY2dCRU1kMjhOZnNENnpLeDZZdFc0ZTFNNGV6M1U3dEVxdldHbG5aWmNNYXZRTjNjeXdBa09wemFTUm9rUGdncmNfajJoMHAzYjUzTjhBM25GNEU2cXFReW5TbXlVUlJXQ2p1UWZnU21mSkFJMGdMV3BUbUJPMmR3?oc=5",
+            "published": "2026-12-09T17:00:00+09:00",
+            "source": "Yahoo!ニュース"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "積水化学工業のアルムナイ採用。「社外で磨いた力を、育ててくれた会社へ」―異業界を経て新規事業を牽引するキャリアリターン - https://mytalent.jp/",
             "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PeFhMOXZoQlROWW0xd1ZwUUpQNmxkbHpaaU9qUFU5OVNxcEVfMkJGRzVkLUZjQnYtdmEwemZiVmw2VlowNmhOZjhKUlY0SjZGUC1J?oc=5",
@@ -1883,13 +1911,6 @@
             "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdHJGNGJSUzZtYnY0dTRNa1VQOGZiRkN3N21oYUhjaW90cTBMQWg5YmRhYk5EaFdRNEk3VHZNb2FaZlp6ZjJycjZVUU93QjkzQnJiNkVGSHZ3RXJvdDlHS2xHaGNWbmZa?oc=5",
             "published": "2026-12-09T17:00:00+09:00",
             "source": "福島民友新聞社"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "柱･梁･壁に耐火被覆､工期3割削減…大和ハウスが吹き付けロボ小型化…｢業界最小･最軽量を実現した｣ (ニュースイッチ) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWhnQlNheEtIcjl0X1ljY2dCRU1kMjhOZnNENnpLeDZZdFc0ZTFNNGV6M1U3dEVxdldHbG5aWmNNYXZRTjNjeXdBa09wemFTUm9rUGdncmNfajJoMHAzYjUzTjhBM25GNEU2cXFReW5TbXlVUlJXQ2p1UWZnU21mSkFJMGdMV3BUbUJPMmR3?oc=5",
-            "published": "2026-12-09T16:09:00+09:00",
-            "source": "Yahoo!ニュース"
         },
         {
             "company_id": "daiwa_house",
@@ -2270,6 +2291,13 @@
             "source": "日テレNEWS NNN"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "「D&I AWARD 2026」において最高位の評価「ベストワークプレイス」に認定 | 旭化成ホームズ株式会社のプレスリリース - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nYzg1ajY0SlhPOThBdjZndlhnbFI5c21tWUpXMVNtcm4wN1VRS1N3X2d1Q2c1R18wZExsTDFRM1JTSE56UzI3SE1rcUMtZjA3UmgxYlczV28wcWJqNzJJd3JydFRMY2dNZVE?oc=5",
+            "published": "2026-12-07T17:00:00+09:00",
+            "source": "PR TIMES"
+        },
+        {
             "company_id": "sumitomo_forestry",
             "title": "【街を森にかえる住友林業の木造建築】 | 光吉 敏郎 | 文藝春秋PLUS - 文春オンライン",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMZXZBZVZXalFJZW5qMVNkSDQ0bnVzd2prSVJ3djI3aDdwdGxqemE4ZlpKdmVfZmlqWm5CRXp2WklGTFdLVWo4YzFqLXhJOXJadlkwS0NkNXdIOFE?oc=5",
@@ -2282,13 +2310,6 @@
             "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TRHNEcWJhY185VVBqdExTWjQ0MHVUVXhIVS1pR1UyNUVMUkNlcFJsd1FpWGlseGllT2xMWEptOGJFaUxxS1YycHp0OA?oc=5",
             "published": "2026-12-07T17:00:00+09:00",
             "source": "文春オンライン"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "「D&I AWARD 2026」において最高位の評価「ベストワークプレイス」に認定 | 旭化成ホームズ株式会社のプレスリリース - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nYzg1ajY0SlhPOThBdjZndlhnbFI5c21tWUpXMVNtcm4wN1VRS1N3X2d1Q2c1R18wZExsTDFRM1JTSE56UzI3SE1rcUMtZjA3UmgxYlczV28wcWJqNzJJd3JydFRMY2dNZVE?oc=5",
-            "published": "2026-12-07T17:00:00+09:00",
-            "source": "PR TIMES"
         },
         {
             "company_id": "hebel_haus",
@@ -2578,13 +2599,6 @@
             "source": "共同通信PRワイヤー"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "「プレミスト鷺沼」販売開始 - 下野新聞社",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tYmhLZmwzaVpqNEtGNE1YZ0xVcDg4Z2ZMdWJuM3pfWWNKTWY2YlRwVmdubnQyQ3l6SXdhSGRqbWRMX1VfNDNwUXZKRVlHVE9OSW0xRk5ibmJrWmM?oc=5",
-            "published": "2026-12-04T10:26:00+09:00",
-            "source": "下野新聞社"
-        },
-        {
             "company_id": "sumitomo_forestry",
             "title": "住友林業館「ひゃくの森」、大阪・関西万博の外壁を再利用。2027年3月開幕の横浜・国際園芸博覧会へ - MICE TIMES ONLINE",
             "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Kb294N1lCZ1JicFEycXFOVExoTWkwa19Oc2o3MjUyclZ6U3BNekhLVUxBZVdFSURSZWltRHZNaHZkYXpxMWc?oc=5",
@@ -2676,6 +2690,13 @@
             "source": "Yahoo!ファイナンス"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ、森組を完全子会社化=グループ全体の施工力底上げ - 住宅産業新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9palNKNXZnQWppVi1yaS1SREJycGhUdVlnRzhsTUZSU3dNdnhvOWJIai1peUtYUUhiTU9uRUdTT0hxM2Z0SGdiLUNkSmfSAUxBVV95cUxPaWpTSjV2Z0FqaVYtcmktUkRCcnBoVHVZZ0c4bE1GUlN3TXZ4bzliSGotaXlLWFFIYk1PbkVHU09IcTNmdEhnYi1DZEpn?oc=5",
+            "published": "2026-12-03T17:00:00+09:00",
+            "source": "住宅産業新聞"
+        },
+        {
             "company_id": "ichijo_komuten",
             "title": "住宅図面の校正にかかる処理時間を約65％削減。1日約500件の図面チェック業務を効率化した、一条工務店様の「Colla - ニコニコニュース",
             "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZ29WU2pURXg4UTc2SU9kcjN5bFl0VXZKUHoweU1jY0FUS282ZExjZDBYamtJTHlqZ3o5MEpyU0VxQ0hGd2UtZF8tQzRJdnZWYVdFSg?oc=5",
@@ -2702,13 +2723,6 @@
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUplTW9LcW83SVhrOGUxMjk3LTlfMW5UMGZla1VSWFBHeG4tTy1hcy0ySWozZGdqd1dabVZpS3dsc2VlMjJRUnhsTTdRQjluUmhCYnNaUGdVeFdNOWFCb0duc1NPeVFRWF83TEZOYU9oa2Y4WjZRRmdwWnJFSmcxZkJobjhSQlU?oc=5",
             "published": "2026-12-03T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズ、森組を完全子会社化=グループ全体の施工力底上げ - 住宅産業新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9palNKNXZnQWppVi1yaS1SREJycGhUdVlnRzhsTUZSU3dNdnhvOWJIai1peUtYUUhiTU9uRUdTT0hxM2Z0SGdiLUNkSmfSAUxBVV95cUxPaWpTSjV2Z0FqaVYtcmktUkRCcnBoVHVZZ0c4bE1GUlN3TXZ4bzliSGotaXlLWFFIYk1PbkVHU09IcTNmdEhnYi1DZEpn?oc=5",
-            "published": "2026-12-03T17:00:00+09:00",
-            "source": "住宅産業新聞"
         },
         {
             "company_id": "hebel_haus",
@@ -2907,6 +2921,20 @@
             "source": "流通ニュース"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズの「Asu-haus 榧日（ひび）」第1回日本エコ建築大賞「NEXT賃貸住宅賞」を受賞 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zNlhqTnhCaHNFUDhEdzlxZ210aXFtMVh1SU5NUDRxYnZRcjB0bk5LVTV3OFhJbGpWdzdTcnQ2UmQyXzRDZEViM2dTcDlBemVmdkxxZTNlUjNDQUZ1akV2S0xwQVpnZ1RtLUE?oc=5",
+            "published": "2026-12-02T17:00:00+09:00",
+            "source": "PR TIMES"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズの「Asu-haus 榧日（ひび）」第1回日本エコ建築大賞「NEXT賃貸住宅賞」を受賞 - Infoseek",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zeVRIeFZQdjR2RlNFMTlyakF5dzcyV2RDNEprZXVDR3R6ZE5tZlI5ZnAzbG9QcmFUX1VqcUN4RjJFSmZRSUg4enFXVWN4NG9taW1KNnY4UnkybGVPX2RxOFRLWG4zMnVLTXp0MjkxX2VCUQ?oc=5",
+            "published": "2026-12-02T17:00:00+09:00",
+            "source": "Infoseek"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "セキスイハイム東海株式会社がクライアント運用管理ソフトウェア「SKYSEA Client View」を導入 - 秋田魁新報電子版",
             "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9odUFDTXY4UjhwSm1raEtHQTUzVDQ1ZWYxczdkaGRlYWl5SDJRWGswOE5qWktYLUZFc0Z2bklYWTJSRk5aWjljUWZEdVNFX3ZWVk1zLXRZRWhNUlRUX2dOR3RR?oc=5",
@@ -2926,20 +2954,6 @@
             "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93UUswR1BfTHNOUEthdzJud08wVXlRcXdxVGVGYnd2N2wyQmUzNGE1a3JOd255U0w5OU5hZHZHa0RkZS1nSUx1dkoyaVJNbzlMVVN2LXdzY2Z0S25UX09YWEhGRFM4b2RUQ1E?oc=5",
             "published": "2026-12-02T17:00:00+09:00",
             "source": "PR TIMES"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズの「Asu-haus 榧日（ひび）」第1回日本エコ建築大賞「NEXT賃貸住宅賞」を受賞 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zNlhqTnhCaHNFUDhEdzlxZ210aXFtMVh1SU5NUDRxYnZRcjB0bk5LVTV3OFhJbGpWdzdTcnQ2UmQyXzRDZEViM2dTcDlBemVmdkxxZTNlUjNDQUZ1akV2S0xwQVpnZ1RtLUE?oc=5",
-            "published": "2026-12-02T17:00:00+09:00",
-            "source": "PR TIMES"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズの「Asu-haus 榧日（ひび）」第1回日本エコ建築大賞「NEXT賃貸住宅賞」を受賞 - Infoseek",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zeVRIeFZQdjR2RlNFMTlyakF5dzcyV2RDNEprZXVDR3R6ZE5tZlI5ZnAzbG9QcmFUX1VqcUN4RjJFSmZRSUg4enFXVWN4NG9taW1KNnY4UnkybGVPX2RxOFRLWG4zMnVLTXp0MjkxX2VCUQ?oc=5",
-            "published": "2026-12-02T17:00:00+09:00",
-            "source": "Infoseek"
         },
         {
             "company_id": "sekisui_heim",
@@ -3320,11 +3334,11 @@
             "source": "遊都総研"
         },
         {
-            "company_id": "ichijo_komuten",
-            "title": "「みんなの家づくり」、一条工務店を検討した先輩施主データが250件突破。建てた75人と、迷ったが選ばなかった175人のデータを分析 (2026年11月30日掲載) - ライブドアニュース",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiVEFTeFAtSkROYkNmNU9YZFJ2ejBVbk5KUElqM3lQRjVKdnlfamUtMkQ2OHR0VW5DODNGck4zZ3hrSUI1ZVJ6akw3d3NQa1B2SUdXM0stamhhZU9Oc0dVMkFB?oc=5",
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ 「アトラスタワー小平小川」竣工 複合施設「小川パレット」の開発完了 - 週刊不動産経営",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKNGFxa2N1Sm9sN2l5b3lnOTdXTUZ3eWtVVFluV0pMSTRHZGJmZUE1cmtkM0RUZVpKd05oUF9BYnpPV2lUN3lQQXY4TEFKeEx4QTd6R0hKQTBnMWRyNm00?oc=5",
             "published": "2026-11-30T17:00:00+09:00",
-            "source": "ライブドアニュース"
+            "source": "週刊不動産経営"
         },
         {
             "company_id": "hebel_haus",
@@ -3335,17 +3349,17 @@
         },
         {
             "company_id": "hebel_haus",
-            "title": "旭化成ホームズ 「アトラスタワー小平小川」竣工 複合施設「小川パレット」の開発完了 - 週刊不動産経営",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKNGFxa2N1Sm9sN2l5b3lnOTdXTUZ3eWtVVFluV0pMSTRHZGJmZUE1cmtkM0RUZVpKd05oUF9BYnpPV2lUN3lQQXY4TEFKeEx4QTd6R0hKQTBnMWRyNm00?oc=5",
-            "published": "2026-11-30T17:00:00+09:00",
-            "source": "週刊不動産経営"
-        },
-        {
-            "company_id": "hebel_haus",
             "title": "既存ヘーベルハウスに付加価値を加えた買取再販事業 第一弾物件を東京都目黒区で販売開始 - Infoseek",
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zQ193UnU3TWtIQ2pDVHhDd1o3b1pVTTZ3d2JvbFk4Q19HMkY3bjBsRUFMQWlqOVk1REk2VWZmekkxNFNmMWI5RXpBaXpkY2JNb3RBLW9KRnBqRDNyY0M2LUhqTjJYMEc0QklDendXbmVBZw?oc=5",
             "published": "2026-11-30T17:00:00+09:00",
             "source": "Infoseek"
+        },
+        {
+            "company_id": "ichijo_komuten",
+            "title": "「みんなの家づくり」、一条工務店を検討した先輩施主データが250件突破。建てた75人と、迷ったが選ばなかった175人のデータを分析 (2026年11月30日掲載) - ライブドアニュース",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiVEFTeFAtSkROYkNmNU9YZFJ2ejBVbk5KUElqM3lQRjVKdnlfamUtMkQ2OHR0VW5DODNGck4zZ3hrSUI1ZVJ6akw3d3NQa1B2SUdXM0stamhhZU9Oc0dVMkFB?oc=5",
+            "published": "2026-11-30T17:00:00+09:00",
+            "source": "ライブドアニュース"
         },
         {
             "company_id": "mitsui_home",
@@ -3425,6 +3439,13 @@
             "source": "ニッキンONLINE"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "毎日ハウジング奈良住宅展示場 - 家サイト",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xNkJDRUlNV3pEVEJvMkxPQUhZT3NEMlI0ZnRpMkRQZ1JoelVRejEzTXV3SHBEOU53aXZPYUVyUnNBUEtUM2p6dWVQMEZ1T1BMbkxLZXV5ZUFXNi1uVUpZamtOUk8zeS1yRHhzVFF3?oc=5",
+            "published": "2026-11-28T17:00:00+09:00",
+            "source": "家サイト"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "下野奨学会に １００万円を寄付 - 下野新聞社",
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LOWZ1anlHRVNidUZIWVo3RjhjVmJabEV0WklOY2dkSm0xWEE4SUx6VUZDYjY4LUhuVGR1RGlLTURQSWl5cF9kLW1abTF4ai1KVlFZNk9ZUnhPcDQ?oc=5",
@@ -3437,13 +3458,6 @@
             "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TZkxvSG9mNWlaY0UxTTU2d0RRQjZSQUFkTEFjWm5WczdOUUJjcmpLMEJCbXpMcHFWNDhoZ3cyWnZxdlBrU19vVTl2dENOUGdYSDBINU45c2s?oc=5",
             "published": "2026-11-28T17:00:00+09:00",
             "source": "山陽新聞"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "毎日ハウジング奈良住宅展示場 - 家サイト",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xNkJDRUlNV3pEVEJvMkxPQUhZT3NEMlI0ZnRpMkRQZ1JoelVRejEzTXV3SHBEOU53aXZPYUVyUnNBUEtUM2p6dWVQMEZ1T1BMbkxLZXV5ZUFXNi1uVUpZamtOUk8zeS1yRHhzVFF3?oc=5",
-            "published": "2026-11-28T17:00:00+09:00",
-            "source": "家サイト"
         },
         {
             "company_id": "panasonic_homes",
@@ -3488,11 +3502,25 @@
             "source": "ニコニコニュース"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "スマートドッグハウス「WanPod」「日経トレンディ12月号2027年ヒット予測100」に第21位で選出 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NaU5rWnRWOV92Zm1fd0ZfenFJVEh6OHNHQW9kTDduSklEVUlsdlhZNHFoUDhyNmp5Z0lLbHdRZUZjdVk4ZGlaSEE1Uk5HcTYtaWFIa0E5bVQ0MUl6Si1STVRVZWlJeHhYaHc?oc=5",
+            "published": "2026-11-27T17:00:00+09:00",
+            "source": "PR TIMES"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "積水化学工業(株)【4204】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lVndKa2pldllKbFFQQUFTMXNaX1lJNUhGRTg3RVhsSTFBNkpVS1dFR2t1Um54bzlXLUNoeXlWaG8tRmFWVklhU1I1TU44Rjk1d1V2cmRUZnJEZllhMDh3?oc=5",
             "published": "2026-11-27T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "ichijo_komuten",
+            "title": "一条工務店が展開する新形態の店舗「ICHIJO PLAZA」、「イオンモール伊達」内に2026年11月27日(金)オープン - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBveDNma1BldUxtSDg3VmJhQUNLTDVFUUhaeGxDSFYwbXg5X2VKcEhuX0dmTDEzRUh3ZmZ5YXdyaEZFazMxNFFnWXo0ZENTMmU3ZTV3cjBxdTlzZXVIZHNSZkktZmF4UVhaTFBV?oc=5",
+            "published": "2026-11-27T17:00:00+09:00",
+            "source": "PR TIMES"
         },
         {
             "company_id": "ichijo_komuten",
@@ -3521,13 +3549,6 @@
             "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XMVRodXFIbi14Z2dLWHdDb0xnMjJUWnQtODZLRTBNc1ZVYzFPb2hpSkVZbjd1QUJidGRSNGFBS3hjX2JNWHEycHBHMm1sSldFWUJHTVVkT1BiZXlLMGh2cnZjUWxoTTVQbTJkUzZFYS1uNVdIdHQ1LThvTQ?oc=5",
             "published": "2026-11-27T17:00:00+09:00",
             "source": "産経ニュース"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "スマートドッグハウス「WanPod」「日経トレンディ12月号2027年ヒット予測100」に第21位で選出 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NaU5rWnRWOV92Zm1fd0ZfenFJVEh6OHNHQW9kTDduSklEVUlsdlhZNHFoUDhyNmp5Z0lLbHdRZUZjdVk4ZGlaSEE1Uk5HcTYtaWFIa0E5bVQ0MUl6Si1STVRVZWlJeHhYaHc?oc=5",
-            "published": "2026-11-27T17:00:00+09:00",
-            "source": "PR TIMES"
         },
         {
             "company_id": "ichijo_komuten",
@@ -3579,18 +3600,18 @@
             "source": "京都新聞デジタル"
         },
         {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業、水循環で認証取得 - 日刊工業新聞",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04SjZPbjdMZE1qeURQMDlmNDBFUkUwcTNCM21fbWJ2bXluXzlDd3BhN1pUQXdhVFdQYXY5X1AwOGZJTFpyOTAtZVFOV3lsaEJRQkZvSnJiNWQ?oc=5",
-            "published": "2026-11-26T17:00:00+09:00",
-            "source": "日刊工業新聞"
-        },
-        {
             "company_id": "hebel_haus",
             "title": "旭化成ホームズが森組にTOB、完全子会社化で施工力確保 不動産開発強化 - 日経クロステック",
             "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PMzk2RDYzNEs5N1l1TVlwZTkydk41SC1JMUo1RGlreFRWTDU3TUs1cXoySHdhNC05bTVUWE41d25aQlk0MVdBcnB5UUpZbWVSU0dtM1daYmFWYllVYmpHN2FZajE2SWs?oc=5",
             "published": "2026-11-26T17:00:00+09:00",
             "source": "日経クロステック"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "積水化学工業、水循環で認証取得 - 日刊工業新聞",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04SjZPbjdMZE1qeURQMDlmNDBFUkUwcTNCM21fbWJ2bXluXzlDd3BhN1pUQXdhVFdQYXY5X1AwOGZJTFpyOTAtZVFOV3lsaEJRQkZvSnJiNWQ?oc=5",
+            "published": "2026-11-26T17:00:00+09:00",
+            "source": "日刊工業新聞"
         },
         {
             "company_id": "mitsui_home",
@@ -3838,6 +3859,13 @@
             "source": "日本経済新聞"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "住宅業界のNPS調査、ヘーベルハウス、カインズが首位に - 新建ハウジング",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85SThzMUVGcnB2dUo4Z21MUTRXcUN6U0xUelFwNHFwUWhHQjJSUExDZHhtNXhlY01uU0xiSVFTN2lkYVJreGpMZmZWRWRQNjBvSEE?oc=5",
+            "published": "2026-11-19T17:00:00+09:00",
+            "source": "新建ハウジング"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "積水化学の高機能プラ事業が上期で過去最高益、高付加価値品が伸長：製造マネジメントニュース（1/2 ページ） - MONOist",
             "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ENUg3ZzZUZDdsUXc5bzlpZHd5MndRUXNKcXlCYWxoR3pxSjgtQS1ydHNVdzhvUl92ZWppTWo1MXlkcGxRVm5EdXpxUGpjUjlDX3cyUU9rNXpLbm5UeFEyUk1UaGRBSzMwUVlKYTNoOA?oc=5",
@@ -3850,13 +3878,6 @@
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tNzBQeVdqbGZOREpJTW85X1pRUm5JVmltSGtuMmJFX09BMWo4TEQ1SmtpeVZibC0zQnNNVmxXdEU5aEYyVE4zR3JqT3h6eUtRc3FOblJKWGVFLU0?oc=5",
             "published": "2026-11-19T17:00:00+09:00",
             "source": "伊賀タウン情報 YOU"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "住宅業界のNPS調査、ヘーベルハウス、カインズが首位に - 新建ハウジング",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85SThzMUVGcnB2dUo4Z21MUTRXcUN6U0xUelFwNHFwUWhHQjJSUExDZHhtNXhlY01uU0xiSVFTN2lkYVJreGpMZmZWRWRQNjBvSEE?oc=5",
-            "published": "2026-11-19T17:00:00+09:00",
-            "source": "新建ハウジング"
         },
         {
             "company_id": "misawa_home",
@@ -3880,6 +3901,20 @@
             "source": "電波新聞デジタル"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "変更報告書 提出者：旭化成ホームズ株式会社：日経会社情報DIGITAL - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PZ25rUC0xdnJidGdZbmcxeVUtNFd6alJUcTc3WGZ5S2ZjRmNBU1RhRGNiUFcwWWVPRW9XOUVESlZOYzlRWVBnTURYNXd1bnlyVUlSXzBUSWl1RHY5NmdUeEtCT2FIVXFXSlFweQ?oc=5",
+            "published": "2026-11-18T17:00:00+09:00",
+            "source": "日本経済新聞"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ株式会社が株式会社　森組＜1853＞株式の変更報告書を提出 - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3ZFbUNpRHNieGg4WG14cU1RU2NLVVJBMWJaR3hBZDhZMTF3OWpzdGJJWmN6Z1hQT1dvN1RsN2xsTmpLaE5wai1IdFN4MjRRZFdhcUtMMWtNVVJwMlBkTXh4enJ2d2RNbldHSjZNTHR6ZjhDQ0FXUHhLVXg4TXRnSVRhUTLSAYoBQVVfeXFMT3FwWDE2ODh2dU9lWG41SElFYnNhOXU0endNODFQcXZ1dUJQR0xCc1BudldlVmZIdmtWekhZMWVwSGQ4TmpSZEMtdnB4NVdKelJFMEJLM3ZQSjVRLVc0WVlnc05EZ3NLZGV5a24yZ0NiVWNjVl9kdnJJU3JrNGVoUU9ycGdjdWNhUVNB?oc=5",
+            "published": "2026-11-18T17:00:00+09:00",
+            "source": "ｄメニューニュース"
+        },
+        {
             "company_id": "ichijo_komuten",
             "title": "夫婦の家事分担は女性に偏りが顕著。不満解消できる合理的な家事分担のルールの決め方とは?! - Yahoo!ニュース",
             "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGtUcFl6UVRFMTNNTm5NVzF3Rnh5MWhwN1VIZExvUHJYYTlfaTJtMFRjOXFKZ1IzTDNIYTVBU2NEbGg5NGlwV2ZwSktKaGx3ejBlaHdNMDE0QkRTZGxHbHpFN0VnYWpxY0x4VzM1clFxX2wzZWNkcUxqLWZoU2R1Z3hkY1NReEp4blZmTnp3?oc=5",
@@ -3899,20 +3934,6 @@
             "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3lkWDg5SkV0ODYyQjJJZGo4aTV2N1ZxaXFXQmVWSTh2SndsR0M2cmtBOEZobnBlMi1XeE1lUm9DVklTTXI0cjdLM3IyVEZzTzdjWFNPdHdncFM1cjBEcFR2MUV1MWZkWjRROFpSc3RrbHZoQS1hbDhmYmNuU1ZSSVItbmpKYWw4QXpMRHBn?oc=5",
             "published": "2026-11-18T17:00:00+09:00",
             "source": "Yahoo!ニュース"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "変更報告書 提出者：旭化成ホームズ株式会社：日経会社情報DIGITAL - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PZ25rUC0xdnJidGdZbmcxeVUtNFd6alJUcTc3WGZ5S2ZjRmNBU1RhRGNiUFcwWWVPRW9XOUVESlZOYzlRWVBnTURYNXd1bnlyVUlSXzBUSWl1RHY5NmdUeEtCT2FIVXFXSlFweQ?oc=5",
-            "published": "2026-11-18T17:00:00+09:00",
-            "source": "日本経済新聞"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズ株式会社が株式会社　森組＜1853＞株式の変更報告書を提出 - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd3ZFbUNpRHNieGg4WG14cU1RU2NLVVJBMWJaR3hBZDhZMTF3OWpzdGJJWmN6Z1hQT1dvN1RsN2xsTmpLaE5wai1IdFN4MjRRZFdhcUtMMWtNVVJwMlBkTXh4enJ2d2RNbldHSjZNTHR6ZjhDQ0FXUHhLVXg4TXRnSVRhUTLSAYoBQVVfeXFMT3FwWDE2ODh2dU9lWG41SElFYnNhOXU0endNODFQcXZ1dUJQR0xCc1BudldlVmZIdmtWekhZMWVwSGQ4TmpSZEMtdnB4NVdKelJFMEJLM3ZQSjVRLVc0WVlnc05EZ3NLZGV5a24yZ0NiVWNjVl9kdnJJU3JrNGVoUU9ycGdjdWNhUVNB?oc=5",
-            "published": "2026-11-18T17:00:00+09:00",
-            "source": "ｄメニューニュース"
         },
         {
             "company_id": "sekisui_heim",
@@ -3992,6 +4013,13 @@
             "source": "読売新聞"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ、中央ビルト工業の事業承継・全株式譲渡へ - 住宅産業新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tdXlOeGRzV3NkZFpKUDdQTTZvVmlPQmNTUm9XWXRwTnFBWi1DSk9mVy12SG0xUFdjZVkxc0ZVRjdndHlucWt2OFdXd0_SAUxBVV95cUxNbXV5Tnhkc1dzZGRaSlA3UE02b1ZpT0JjU1JvV1l0cE5xQVotQ0pPZlctdkhtMVBXY2VZMXNGVUY3Z3R5bnFrdjhXV3dP?oc=5",
+            "published": "2026-11-17T17:00:00+09:00",
+            "source": "住宅産業新聞"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "積水化学工業、良質な賃貸供給拡大に向けフージャースグループと提携 - Housing Tribune Online",
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Gd3VHeThnSXdMVnlkQXlXUnVjZmJYUWo2a21EWmkyNVIyd2dSU1BqVG1lWWxIa1plZDVsb1lzeFlnTXBIY3E4QWEzQTVrZllPMzJXVnB3?oc=5",
@@ -4018,13 +4046,6 @@
             "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Scmp5dXdHYXNGbHVLUFBDN3BqaDRoRWg3TTFjQWhGZWhseHRwM0d2bHhQOHBGeFZvSkxpUTJZbFZ0R0J2dzMwLU5Xcw?oc=5",
             "published": "2026-11-17T17:00:00+09:00",
             "source": "47NEWS"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズ、中央ビルト工業の事業承継・全株式譲渡へ - 住宅産業新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tdXlOeGRzV3NkZFpKUDdQTTZvVmlPQmNTUm9XWXRwTnFBWi1DSk9mVy12SG0xUFdjZVkxc0ZVRjdndHlucWt2OFdXd0_SAUxBVV95cUxNbXV5Tnhkc1dzZGRaSlA3UE02b1ZpT0JjU1JvV1l0cE5xQVotQ0pPZlctdkhtMVBXY2VZMXNGVUY3Z3R5bnFrdjhXV3dP?oc=5",
-            "published": "2026-11-17T17:00:00+09:00",
-            "source": "住宅産業新聞"
         },
         {
             "company_id": "hebel_haus",
@@ -4083,6 +4104,27 @@
             "source": "朝日新聞"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ、森組を完全子会社化へ、ＴＯＢで施工力強化、不動産開発拡大へ - 住宅新報",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xTFZvX1ZnanpRbW1udHZwWXdxOFBrbDExaVdxenVkS3MtM3haZnotVWR5Q09XNS1QVlJ0ZlBZV25HMGs5NUlPTENGaXJxc2V3?oc=5",
+            "published": "2026-11-16T17:00:00+09:00",
+            "source": "住宅新報"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "旭化成ホームズ、大阪のゼネコン「森組」を完全子会社化 - Housing Tribune Online",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rS0xfa2xyS2FHNXRTdHFkTHVwMjNFYmZBY3g5cTJka3FXMTl5UDBkVVNIZzB4QVZ2dExVNzNQZC1ScC1PZlpKYVR6OTJ1ZHdwakxMN0VR?oc=5",
+            "published": "2026-11-16T17:00:00+09:00",
+            "source": "Housing Tribune Online"
+        },
+        {
+            "company_id": "hebel_haus",
+            "title": "★ヘーベルハウス四日市展示場 ＧＲＡＮＤ ＯＰＥＮ★限定3棟モニター募集中★ - 家サイト",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uS2dFRWxkQWd4MlBNTUctcjdmR3NkWmlFLWFPVEo0TzR6Z2kzMEdyWFZyZzNTcndCbTRjVjYtMThfOGxaZWVhaWZIeFQ2d0FGSHZ5VWVuYkUydjFjajJQbDI3U1EwNFZfX2dyOE9n?oc=5",
+            "published": "2026-11-16T17:00:00+09:00",
+            "source": "家サイト"
+        },
+        {
             "company_id": "sekisui_heim",
             "title": "積水化学工業住宅カンパニー2027年3月期第2四半期業績、増収増益=金利上昇で顧客の予算縮小 - 住宅産業新聞",
             "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IZEQ2aUM3SFllZ1k1V2RlYmtWR1RXbzlkbTFiU3R4UUZGR0NEX2VtdDJCQ1B0T3RXelVJWi0tc3RpUmxWeWR4clhHQnbSAUxBVV95cUxNSGRENmlDN0hZZWdZNVdkZWJrVkdUV285ZG0xYlN0eFFGRkdDRF9lbXQyQkNQdE90V3pVSVotLXN0aVJsVnlkeHJYR0J2?oc=5",
@@ -4107,27 +4149,6 @@
             "company_id": "ichijo_komuten",
             "title": "🔎【展示場リニューアル！】Lachic Series新登場 - 家サイト",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mTmtBTHdUQ3hHZUF5ZW96WWZnWWpvX25LdXo0QVNjN3JSNkFxMlROZVhPVlFLVzlaRno3S29wcG96V19KOXZMRGEwOUhJZjNZYmpLWVY3dVViZUYtaGRQd2lYemh1bzdZdE1zei1n?oc=5",
-            "published": "2026-11-16T17:00:00+09:00",
-            "source": "家サイト"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズ、森組を完全子会社化へ、ＴＯＢで施工力強化、不動産開発拡大へ - 住宅新報",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xTFZvX1ZnanpRbW1udHZwWXdxOFBrbDExaVdxenVkS3MtM3haZnotVWR5Q09XNS1QVlJ0ZlBZV25HMGs5NUlPTENGaXJxc2V3?oc=5",
-            "published": "2026-11-16T17:00:00+09:00",
-            "source": "住宅新報"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "旭化成ホームズ、大阪のゼネコン「森組」を完全子会社化 - Housing Tribune Online",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rS0xfa2xyS2FHNXRTdHFkTHVwMjNFYmZBY3g5cTJka3FXMTl5UDBkVVNIZzB4QVZ2dExVNzNQZC1ScC1PZlpKYVR6OTJ1ZHdwakxMN0VR?oc=5",
-            "published": "2026-11-16T17:00:00+09:00",
-            "source": "Housing Tribune Online"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "★ヘーベルハウス四日市展示場 ＧＲＡＮＤ ＯＰＥＮ★限定3棟モニター募集中★ - 家サイト",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uS2dFRWxkQWd4MlBNTUctcjdmR3NkWmlFLWFPVEo0TzR6Z2kzMEdyWFZyZzNTcndCbTRjVjYtMThfOGxaZWVhaWZIeFQ2d0FGSHZ5VWVuYkUydjFjajJQbDI3U1EwNFZfX2dyOE9n?oc=5",
             "published": "2026-11-16T17:00:00+09:00",
             "source": "家サイト"
         },
@@ -4209,13 +4230,6 @@
             "source": "株式会社電力シェアリング"
         },
         {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業住宅カンパニー、GX ZEH対応の戸建て新商品を発売=創蓄容量の最適提案も - 住宅産業新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53dkRQanV6NlBDbUYyTjhFdXVCYU9VRDYzdWwtbVMyTlk4elR6d0oyWEk3SXd2U2lBNFMtbTVSVGVYeFpwRlBwQTBXU0HSAUxBVV95cUxOd3ZEUGp1ejZQQ21GMk44RXV1QmFPVUQ2M3VsLW1TMk5ZOHpUendKMlhJN0l3dlNpQTRTLW01UlRlWHhacEZQcEEwV1NB?oc=5",
-            "published": "2026-11-13T17:00:00+09:00",
-            "source": "住宅産業新聞"
-        },
-        {
             "company_id": "hebel_haus",
             "title": "森組－買い気配 旭化成ホームズが1株564円でTOB 上場廃止へ(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0taVnduWm1od2t3UjY0QVVDY0dEanJ2U1J5Y081NDJGR1BhN0tkbXZISm41S01GblZVdWszVHVtbXhoREptSGVBUEJ6em5MZDJWVmZsTEZ2THJlUFRITTVRRC1iajUwZmZTdUliYV96N092ZXAyQjI3WXhHMm5EdUsySGtKbW8?oc=5",
@@ -4242,6 +4256,13 @@
             "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oUTNTcVBGcEdMZTVQeURNeUVqN09md3ltWFdvSU0yenRlYzRsYVlaTlB6Rlpxa0JJRFZzWUVyVkZkVmxURFRHaURXUWJpZi1QcUx4XzdBZF9CUl9OTndXVC11c3NIYXZHX3JqLVRTTQ?oc=5",
             "published": "2026-11-13T17:00:00+09:00",
             "source": "TradingView"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "積水化学工業住宅カンパニー、GX ZEH対応の戸建て新商品を発売=創蓄容量の最適提案も - 住宅産業新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53dkRQanV6NlBDbUYyTjhFdXVCYU9VRDYzdWwtbVMyTlk4elR6d0oyWEk3SXd2U2lBNFMtbTVSVGVYeFpwRlBwQTBXU0HSAUxBVV95cUxOd3ZEUGp1ejZQQ21GMk44RXV1QmFPVUQ2M3VsLW1TMk5ZOHpUendKMlhJN0l3dlNpQTRTLW01UlRlWHhacEZQcEEwV1NB?oc=5",
+            "published": "2026-11-13T17:00:00+09:00",
+            "source": "住宅産業新聞"
         },
         {
             "company_id": "hebel_haus",
@@ -4326,13 +4347,6 @@
             "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRnZYSGFwMkJLSzV1VEtnRDFBY3pLMERia2FpTWlLdThOazNSVno4N0hHdVRCcUw2V0lidHp0cGRiUjFNaW1VdTRtM1pBc2ZfZkJvb0JzQnpwSU1OWUZVbWtFdjA3WUdYX0o4N2pzTXZXTU1ubXhuXzRHenZBbW1RUkZSVnN4WTJpZEhucTNB0gGAAUFVX3lxTFBndll2d0ZkX0tRYzVRTGVsUGZxZTB0MmJkWnlmenlrTGxocUZmaElEWmJ4V3JkQ2tUcWlIQkhVYUh5eUtsR3QwVjRzUmI2aUs0d1pqN3BDVUl3OC1JSmdvaExLcTM2NnBIdnh0THo4ZW90Si10M1dQRDMwclFqeENz?oc=5",
             "published": "2026-11-12T19:09:00+09:00",
             "source": "ｄメニューニュース"
-        },
-        {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業(株)【4204】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBub1ExT2hGQ3FhN3BQMDBYSWxucmNHOGowVlFDU3NxRnY1Qmg4Nm44LWJyUU53SVY4Sl9EbEl1eTNaOE83RElMZHA0cGY3NnppeW9nTmUtZDV6NXFQLW5iNUhIek5EeVJ3NUJuUklKRzdmMHlfMUE?oc=5",
-            "published": "2026-11-12T19:03:05+09:00",
-            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "hebel_haus",
@@ -4454,13 +4468,6 @@
             "source": "家サイト"
         },
         {
-            "company_id": "ichijo_komuten",
-            "title": "「共働き夫婦の家事シェアに関する意識調査2026」結果を発表 家事分担の理想の割合は男女ともに「5：5」が1位。男性の約6割は自身の負担が4割以下が理想と回答。 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVDIyTWpLSmpVRm1lOTRWbUVIWmY1UnR6VzFzYS1UcTBKQjJvSmFqNHlHMTl3ODJ0UFNXbVVEYXF6YUpDY3FrbGltUS11a0lOT3RCV0trbEFNOGNLbTk2MHJhOWwwM0FZaVE?oc=5",
-            "published": "2026-11-09T17:00:00+09:00",
-            "source": "PR TIMES"
-        },
-        {
             "company_id": "hebel_haus",
             "title": "旭化成ホームズの中央ビルト工業を子会社化 タカミヤ - 住宅新報",
             "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJS1Rqem02NWpudDJnalJ1MXhoRXFqd2RYQVJnVENCU3VMVnNuUUtqTjZVRVg2RERNY1huOGQyYlhOeHNFS0lzQkQ5RGRxY0Zm?oc=5",
@@ -4473,6 +4480,13 @@
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fdTlWOEx3MUNsbHcyUDZsUC1SdF9adklnMkV3WkZsRjJ3dGJVWlFFWEhSVk9oLW9ZRExZR2UzeUxsRkpLQmpuQXhoUHV5UjJKN1E?oc=5",
             "published": "2026-11-09T17:00:00+09:00",
             "source": "mytalent.jp"
+        },
+        {
+            "company_id": "ichijo_komuten",
+            "title": "「共働き夫婦の家事シェアに関する意識調査2026」結果を発表 家事分担の理想の割合は男女ともに「5：5」が1位。男性の約6割は自身の負担が4割以下が理想と回答。 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVDIyTWpLSmpVRm1lOTRWbUVIWmY1UnR6VzFzYS1UcTBKQjJvSmFqNHlHMTl3ODJ0UFNXbVVEYXF6YUpDY3FrbGltUS11a0lOT3RCV0trbEFNOGNLbTk2MHJhOWwwM0FZaVE?oc=5",
+            "published": "2026-11-09T17:00:00+09:00",
+            "source": "PR TIMES"
         },
         {
             "company_id": "mitsui_home",
@@ -4580,18 +4594,18 @@
             "source": "リアルエコノミー"
         },
         {
-            "company_id": "ichijo_komuten",
-            "title": "【一条工務店】「ジョーくんと楽しく学ぼう！イザ！カエルキャラバン！」開催 - 朝日新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiLTdhaENzcXBQb3d0U2lzLWxENF84ek05Z215RW1uRUh2NTVGb3cyYlhWYU5TWF9mVnVxZU0xWUxlaFA5UEFfTS14cDJkaF9aMjZvbnhEMHFFMjN5N2FtWlBWQU5uR0k?oc=5",
-            "published": "2026-11-04T17:00:00+09:00",
-            "source": "朝日新聞"
-        },
-        {
             "company_id": "hebel_haus",
             "title": "旭化成ホームズ、Amazonと「Alexa+」活用で基本合意 - 新建ハウジング",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MRmZvN1VwOU1xb0M0LWV0VGlMcWJKU2JsZk11ODBYaVh0YzlNZHlzMEdVZ1BTN2E5QWQyNzg4WHpnaEhJRWt1YTcxWWFoaWhTRGc?oc=5",
             "published": "2026-11-04T17:00:00+09:00",
             "source": "新建ハウジング"
+        },
+        {
+            "company_id": "ichijo_komuten",
+            "title": "【一条工務店】「ジョーくんと楽しく学ぼう！イザ！カエルキャラバン！」開催 - 朝日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiLTdhaENzcXBQb3d0U2lzLWxENF84ek05Z215RW1uRUh2NTVGb3cyYlhWYU5TWF9mVnVxZU0xWUxlaFA5UEFfTS14cDJkaF9aMjZvbnhEMHFFMjN5N2FtWlBWQU5uR0k?oc=5",
+            "published": "2026-11-04T17:00:00+09:00",
+            "source": "朝日新聞"
         },
         {
             "company_id": "misawa_home",
@@ -4896,6 +4910,13 @@
         },
         {
             "company_id": "misawa_home",
+            "title": "「ASMACI多賀城開発事業」本格始動 11.4万㎡の大学跡地に”医・職・住”を備えた街を開発 - 週刊不動産経営",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ad01vM3BZQU8wQjNXVk91eU5qcno3N29XTXNGcGlqOGx6ODN5MmVlWkRFSDR0VXBQYW1NR2lOMTNIVHJnVGptN3p0bl9OSm1Lb2tOaFZyNXdIUmRSZlVF?oc=5",
+            "published": "2026-10-26T16:00:00+09:00",
+            "source": "週刊不動産経営"
+        },
+        {
+            "company_id": "misawa_home",
             "title": "【ミサワホーム】理想の暮らし発見ツアー開催！！ - 家サイト",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIYlNKaU15MWlpcmRmV2FlYmprU2ktMzR6Uk9Xc1dwcHIxckh2X3VseUR4Yk9BTm12elFZMXk3Q1dsRVppSDQ4eDV3UGswQnRRU3lCM3lwaWxxSlRSVGVjLTdIX25maHFnZ3dZWFN3?oc=5",
             "published": "2026-10-26T16:00:00+09:00",
@@ -5066,13 +5087,6 @@
             "company_id": "hebel_haus",
             "title": "（いま聞く）政年康夫さん 旭化成ホームズ・ヘーベルヴィレッジ担当 シニア向け賃貸住宅、狙いは？ - 朝日新聞",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ORlVtcURtM2ZvQWh2TVVBRHlPN3YwOWllbEIyZG1sNWppWnRMTzZaa0J4MDNDYV9QX2lMc0dWNm82eEk3Rk1UZmtobndqc0ZnRnJDMkVEM0hvbFVSLVlxbmdXcFRDbm1jUmVJWmdR?oc=5",
-            "published": "2026-10-20T16:30:00+09:00",
-            "source": "朝日新聞"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "（いま聞く）政年康夫さん 旭化成ホームズ・ヘーベルヴィレッジ担当 シニア向け賃貸住宅、狙いは？ - 朝日新聞",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUN0NUOHgxcmFmd190VjZvSzByTmxNZVhkVTZQVzJUN3Q2M2h4Y3ZzWWpCVS1aVXhvSzFlZDJrVU5uRzU1SnE3RVoySjlwTkZtZEx3U0ExeXZmTFdWUThOVmVCYzczSllLRXFvV253?oc=5",
             "published": "2026-10-20T16:30:00+09:00",
             "source": "朝日新聞"
         },
@@ -5539,13 +5553,6 @@
             "source": "伊賀タウン情報 YOU"
         },
         {
-            "company_id": "ichijo_komuten",
-            "title": "一条工務店が展開する、水害対策住宅「耐水害住宅」が累計1万棟の契約を達成 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93eE92b01KaDVtOXNNNU5aR1dNWk9wRHVuajlaNUZMclBoQy11eTBHX1VOMG5WbDB5b3VXLUJnZXFiTUd1Nm5LdVFKRFVjMXotQV9ESVBLTlM4T0daWjlFTDItVHRyQUExZUE?oc=5",
-            "published": "2026-10-09T16:00:00+09:00",
-            "source": "PR TIMES"
-        },
-        {
             "company_id": "misawa_home",
             "title": "【2026年10月最新独自調査】評判悪い？やばい？ミサワホームの評判と坪単価をプロが分析 - 新日本保険新聞社",
             "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rbFp6MnV0SDQ4Xzg5em4zMmF6SmtNd2hTR1Q2NmplUkhsdXBzYVEwUWdtcG5DNVhCYWhsckNPamFraXowNFNUSktGZzlyX0h4WmZ1MlRvbDUxa0FvUml2TFdXblY?oc=5",
@@ -5698,13 +5705,6 @@
             "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTmxPM29ZLVN5dTdoQU1BcU5oN0pTWEM1NHVpOEo0NFZwcnJLM2kyQzZUUnkyWUJMbE5MV0dxejM4MzRqdkV0ZkdsTVNZZnVJck0zeWFFalBQT01xMTZRYnNsdU16dlFCRHE5bjlUdm5lU2NHM1cyeHdhMklkLU5McWdCVloxZw?oc=5",
             "published": "2026-09-29T11:06:52+09:00",
             "source": "rakumachi.jp"
-        },
-        {
-            "company_id": "misawa_home",
-            "title": "【ミッフィーミニバッグがもらえる】展示場来場予約フェア - SBSマイホームセンター",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LcldFR0hvd2d3UDh5SDZDYTNOVm91aFpXX2tGX1lpNlk1TDVWODY2bklaYUZsSkFJd1NHUm9CQlZhdUJnX1VhdE8zdzFKNmpKMlE?oc=5",
-            "published": "2026-09-28T17:38:11+09:00",
-            "source": "SBSマイホームセンター"
         },
         {
             "company_id": "panasonic_homes",
