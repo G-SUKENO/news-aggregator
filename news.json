@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-20T14:51:54.647830+09:00",
+    "generated_at": "2026-12-20T20:33:39.537542+09:00",
     "articles": [
         {
             "company_id": "misawa_home",
@@ -147,6 +147,55 @@
             "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtcXdOSzJ5dTUxcEdiQXFobGs3V2FZQ0RTLVkydVJOU1p3MUhWaDFUX1BZeTdVNllyYnF0TDNwRDJMWER3MnY4ZGhEVWFaQ0R3UmM2LS1iLW9DaHFT?oc=5",
             "published": "2026-12-18T17:11:36+09:00",
             "source": "愛媛新聞"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "大和ハウス工業(株)【1925】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RnRlSVBqVUVBTGZ4dEd0d0lSYTJWcTItQVFjRktudUxfR3gtUGtKSVdQUmFyb3M4TmRvNmFOeVU2QTN5T3VNcTcxMVo1bmFfNnc?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス(株)【1928】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCbEtBd25jQV85Tlg5bTRHemdLbWZwRnF6T3U4NEl0S1B6MFozTUZRdlV1ei1PZjBHNHF2U2h3YWtiQzVJaVZQcjdKbHZqd1dLQUE?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス(株)【1928】：掲示板 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkOWd6ZnNuWWdsMTVHcW5KaHpUZGtWREwtSXhtN25xem9qclZuTzFMblpmNU5jOU02YjVLS0d3dlk4TW5ReDNzWFh6SGVuRkNtOFRiRkd6bm5tQQ?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "積水化学工業(株)【4204】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JMHgyWUt2R1JvOFpYLW85VFNnX3lTWTNSU0VlWjAwLXBVQ1hzU0NLSUl5dXhyeXd5ZEZoRXpMV3N6TUd3RTBPQ2RtUGF4YTFNRnc?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "積水化学工業(株)【4204】：掲示板 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jay1ranFOdUo2Y00tVkJJVnJXczFyaWdaRVlhNWNISlRUcUJlelhsMlQwaFNsTXZBczd2SmlQaE5JUU91RmUya2JaQXlpNjZaTFZKc2xZY0djZw?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業(株)【1911】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bUJfR1A5VWdKakxRN0dJUzNqd3d6eGtaQzczNnZpc1pCZTgyYWNub0xpRzhBb2xCVHpfQlRpQkp1QVV1bkxfVTk5RXNSWjFNZUE?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業(株)【1911】：掲示板 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMkUtWjFpU3RmWDJVYm9DRGk5X25YLXM5bVVMTWN1MUlxLUNxcDRodDFCV0pITDdndXpXbm1Sb1VwYnk5blJCWEh6M3ZiV0RsREVfYjBobEJSUQ?oc=5",
+            "published": "2026-12-18T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "sekisui_heim",
@@ -605,7 +654,7 @@
         },
         {
             "company_id": "daiwa_house",
-            "title": "大和ハウス大友社長、戸建ての供給継続へ「全国展開の旗一旦降ろす」 - 日本経済新聞",
+            "title": "大和ハウス工業・大友浩嗣社長、戸建ての供給継続へ｢全国展開の旗一旦下ろす｣ - 日本経済新聞",
             "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zemtlbzhVQTVKdE9tZTd4ZWQzejJ3MFZwSlAxTURobWx1OExpRnU5ekpEc3RoaXcyRmwxT1pSWDBEVVIyYWI2OTliSXdnRzZSS24wbm0tMVg2b19VcFFuMDNVcUhBcE55anRSNg?oc=5",
             "published": "2026-12-16T05:00:00+09:00",
             "source": "日本経済新聞"
@@ -1108,13 +1157,6 @@
             "source": "rakumachi.jp"
         },
         {
-            "company_id": "daiwa_house",
-            "title": "大和ハウス工業(株)【1925】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RnRlSVBqVUVBTGZ4dEd0d0lSYTJWcTItQVFjRktudUxfR3gtUGtKSVdQUmFyb3M4TmRvNmFOeVU2QTN5T3VNcTcxMVo1bmFfNnc?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
             "company_id": "panasonic_homes",
             "title": "パナソニックホームズとトヨタホームが共同調査=長く住み続けられる住まいは「柔軟性・可変性」が重要 - 住宅産業新聞",
             "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhbXZkYU1Ib1IzaU5OY1JOSU9tZ2F5dW93eEg5TkszUXM4aGJUUEp0a1JWYzYyZm1vZ0RpSkRmY295dXoxRHBhak5aQU3SAUxBVV95cUxQYW12ZGFNSG9SM2lOTmNSTklPbWdheXVvd3hIOU5LM1FzOGhiVFBKdGtSVmM2MmZtb2dEaUpEZmNveXV6MURwYWpOWkFN?oc=5",
@@ -1127,48 +1169,6 @@
             "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKSDBNa1BBdVFFQXM1Nkp5ajF5X19weWNwSkNLRmxBRnRNMndVbVBkUmh1R2RlT1lURVpQRVBKOXBSU1RXUmh4VEg5bmEzRnk5ZEhpYmtjMHI?oc=5",
             "published": "2026-12-11T17:00:00+09:00",
             "source": "日刊工業新聞"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス(株)【1928】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCbEtBd25jQV85Tlg5bTRHemdLbWZwRnF6T3U4NEl0S1B6MFozTUZRdlV1ei1PZjBHNHF2U2h3YWtiQzVJaVZQcjdKbHZqd1dLQUE?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス(株)【1928】：掲示板 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkOWd6ZnNuWWdsMTVHcW5KaHpUZGtWREwtSXhtN25xem9qclZuTzFMblpmNU5jOU02YjVLS0d3dlk4TW5ReDNzWFh6SGVuRkNtOFRiRkd6bm5tQQ?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業(株)【4204】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JMHgyWUt2R1JvOFpYLW85VFNnX3lTWTNSU0VlWjAwLXBVQ1hzU0NLSUl5dXhyeXd5ZEZoRXpMV3N6TUd3RTBPQ2RtUGF4YTFNRnc?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業(株)【4204】：掲示板 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jay1ranFOdUo2Y00tVkJJVnJXczFyaWdaRVlhNWNISlRUcUJlelhsMlQwaFNsTXZBczd2SmlQaE5JUU91RmUya2JaQXlpNjZaTFZKc2xZY0djZw?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業(株)【1911】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bUJfR1A5VWdKakxRN0dJUzNqd3d6eGtaQzczNnZpc1pCZTgyYWNub0xpRzhBb2xCVHpfQlRpQkp1QVV1bkxfVTk5RXNSWjFNZUE?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業(株)【1911】：掲示板 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMkUtWjFpU3RmWDJVYm9DRGk5X25YLXM5bVVMTWN1MUlxLUNxcDRodDFCV0pITDdndXpXbm1Sb1VwYnk5blJCWEh6M3ZiV0RsREVfYjBobEJSUQ?oc=5",
-            "published": "2026-12-11T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "daiwa_house",
@@ -1501,6 +1501,13 @@
         },
         {
             "company_id": "sekisui_house",
+            "title": "積水ハウスが9年ぶりにトップ交代へ 新社長には大村泰志氏が昇格 - ITmedia",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwVFJMeDlKdWVRdC1WMG9ReDNoQ1VHYkItZjlRWUR6NXZweHY1aUFzTGE0c01YeWs1bnBpZm5kZVFjUkRhemFJNUdLcDA4ZU5BcGVjMUFnWWFnY2xhV0lmdk8zMzVhMzQ2NUxPd1lWWmJaUQ?oc=5",
+            "published": "2026-12-10T17:00:00+09:00",
+            "source": "ITmedia"
+        },
+        {
+            "company_id": "sekisui_house",
             "title": "積水ハウス、2-10月期(3Q累計)経常が15％増益で着地・8-10月期は5％減益 - 株探",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lSGgwUVhQS1RhUkNYTl9nQVZPblFOTjJIWHhBQWFFYUJ6d0dEMmhRR1I0dUdkRzZHekwzZmtVUFdxaERGWGRJVkdlMy12eE1CcEE?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
@@ -1515,17 +1522,17 @@
         },
         {
             "company_id": "sekisui_house",
-            "title": "積水ハウス社長に大村泰志氏 ９年ぶり、経営体制強化 - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRHdpQ1lMcTJ4cVFmSmRWek53WWlHeXhEZkZEcklxa2ZDbElPMFA4Ump4UVRRUGxTT253T3NmUGx0MDVVRTQxVkpGcUx0LXdvM3hFalh5em82NzY5LWRfUFpKMGxGN2J0dGlHWk9NVTRHQU1TZ2dHOVV0a1Y?oc=5",
-            "published": "2026-12-10T17:00:00+09:00",
-            "source": "山陽新聞"
-        },
-        {
-            "company_id": "sekisui_house",
             "title": "積水ハウス社長に大村泰志氏 27年2月昇格 仲井嘉浩氏は会長に 9年ぶりトップ交代（産経新聞） - Yahoo!ニュース",
             "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPUE43SXVQbTgxVjJmb2FreFI1dzlrOE12R3dJalNCWUk3aHktc1h3UGVEc2p0bXkwejVvQjZJT2ZPVUV3Mnc0NExydmMwSF9qX3A5cDVLYS10blZOcG5mSUFTLXFVTzNnVVZaa2pVV3BwWWIxUkpXcUpQc21XY2s?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
             "source": "Yahoo!ニュース"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス社長に大村泰志氏 ９年ぶり、経営体制強化 - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zbTktY2g5Q3FRSzRIWVVEU2FIVGU4dzlZdHpicklVaGtWWkwxMW9ZcFlDMURBbUIxbkxXUWo4TktfVWpHOWpWMEVhdFVPdFl6RXBrdlBZME42WEE?oc=5",
+            "published": "2026-12-10T17:00:00+09:00",
+            "source": "山陽新聞"
         },
         {
             "company_id": "sekisui_house",
@@ -1537,7 +1544,7 @@
         {
             "company_id": "sekisui_house",
             "title": "積水ハウス社長に大村泰志氏 ９年ぶり、経営体制強化 - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zbTktY2g5Q3FRSzRIWVVEU2FIVGU4dzlZdHpicklVaGtWWkwxMW9ZcFlDMURBbUIxbkxXUWo4TktfVWpHOWpWMEVhdFVPdFl6RXBrdlBZME42WEE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRHdpQ1lMcTJ4cVFmSmRWek53WWlHeXhEZkZEcklxa2ZDbElPMFA4Ump4UVRRUGxTT253T3NmUGx0MDVVRTQxVkpGcUx0LXdvM3hFalh5em82NzY5LWRfUFpKMGxGN2J0dGlHWk9NVTRHQU1TZ2dHOVV0a1Y?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
             "source": "山陽新聞"
         },
@@ -1550,17 +1557,17 @@
         },
         {
             "company_id": "sumitomo_forestry",
+            "title": "レノバ、売り出し価格を578円に決定 住友林業が売却（ロイター） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JNmdBcllhNXlKV1A4RzVHaWVsWFNZcFhqYkd2aENfWnJWZmJZTURRQTBjczJyN3R4VVJFTmRpMkVUYjdIaTNyYk5OTU1fdVhfM0JLVThWTmx3b0Z2V3pYaXdCa1U3LUJKMmNyQ3Z4bUtYWmdFTUJ6eGVzeG5VUE0?oc=5",
+            "published": "2026-12-10T17:00:00+09:00",
+            "source": "Yahoo!ニュース"
+        },
+        {
+            "company_id": "sumitomo_forestry",
             "title": "レノバ、売り出し価格を578円に決定 住友林業が売却 - Reuters",
             "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3ljU2pObjl0ZWRmY0tRQlpWYWlVWmNydTNCZklKWC1GZ2d1Q01rYXhMVmdyejcxdUxWWGNoX0lENDUzZnBNWFFlejlFamFQc1NkTzg5ZEpuMDBhSHJQTWg1THRyeUlKNHRMd2d0aGJQTlg3dHg2Qnh0dHlQaVBMUG1DN0hfTHJ6eVJLV1NCWVV1UQ?oc=5",
             "published": "2026-12-10T16:43:49+09:00",
             "source": "Reuters"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "レノバ、売り出し価格を578円に決定 住友林業が売却（ロイター） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JNmdBcllhNXlKV1A4RzVHaWVsWFNZcFhqYkd2aENfWnJWZmJZTURRQTBjczJyN3R4VVJFTmRpMkVUYjdIaTNyYk5OTU1fdVhfM0JLVThWTmx3b0Z2V3pYaXdCa1U3LUJKMmNyQ3Z4bUtYWmdFTUJ6eGVzeG5VUE0?oc=5",
-            "published": "2026-12-10T16:43:28+09:00",
-            "source": "Yahoo!ニュース"
         },
         {
             "company_id": "sumitomo_forestry",
@@ -1631,13 +1638,6 @@
             "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkYmNsOFR0LTdobTk1MV9UNHRrWXdPS3U3MFRqZ0EwbUNibHpERlpzcGozWlRMSk5xRUlXdm5aQ2VYSkwtdmR3Z2kzVWZweDctOW5vN0RR?oc=5",
             "published": "2026-12-10T15:19:28+09:00",
             "source": "建設通信新聞Digital"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウスが9年ぶりにトップ交代へ 新社長には大村泰志氏が昇格 - ITmedia",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwVFJMeDlKdWVRdC1WMG9ReDNoQ1VHYkItZjlRWUR6NXZweHY1aUFzTGE0c01YeWs1bnBpZm5kZVFjUkRhemFJNUdLcDA4ZU5BcGVjMUFnWWFnY2xhV0lmdk8zMzVhMzQ2NUxPd1lWWmJaUQ?oc=5",
-            "published": "2026-12-10T15:14:00+09:00",
-            "source": "ITmedia"
         },
         {
             "company_id": "sekisui_house",
@@ -3090,13 +3090,6 @@
         },
         {
             "company_id": "sekisui_heim",
-            "title": "当社初 不動産・リノベーションの住まい相談拠点が誕生 『群馬セキスイハイム Estate＆Renovation COUNTER』 オープン - Newscast.jp",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNmdDa1ZFaFFFbHFZdHpIaThLYWdRVjd3NWtKM29kYlBId0hRR1pyU2VJWTRJalZhME9sWXJlNlJtakhaWVBYdXF0TzNaUGM?oc=5",
-            "published": "2026-12-01T17:00:00+09:00",
-            "source": "Newscast.jp"
-        },
-        {
-            "company_id": "sekisui_heim",
             "title": "積水化学工業株が一進一退 ペロブスカイト電池の協業報道、反応薄 - 日本経済新聞",
             "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZXFvSUI2MjlxTHVJQS1vdGtFU3RnMUgxNGY2VEFLUGlkZDdHVDdHYU16MGtla0JTcERFQ0s1UWVUSS12MnhuTzNsaHlyTWhGYUJ6MmJoTlJ6RWJ5VUlRLUlIcjBidWx1MTF6bw?oc=5",
             "published": "2026-12-01T17:00:00+09:00",
@@ -3115,6 +3108,13 @@
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnNFUGRvQzlvTlFOOHlDWnpGcmVTam9iSjI5RThGNlRhUWk2azhfVnBxaDE2bW5XckM4WTZXWE16ZnVTbWZQR05IYWVQXzF5blFOX05fV3AwVnBXWk1aY1U2UXRkUkRPMGpvTzMtb3R5RXJyYUczcld1c09YQThOeklmZmFLTU0?oc=5",
             "published": "2026-12-01T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "当社初 不動産・リノベーションの住まい相談拠点が誕生 『群馬セキスイハイム Estate＆Renovation COUNTER』 オープン - Newscast.jp",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uNmdDa1ZFaFFFbHFZdHpIaThLYWdRVjd3NWtKM29kYlBId0hRR1pyU2VJWTRJalZhME9sWXJlNlJtakhaWVBYdXF0TzNaUGM?oc=5",
+            "published": "2026-12-01T17:00:00+09:00",
+            "source": "Newscast.jp"
         },
         {
             "company_id": "sekisui_heim",
@@ -3668,6 +3668,13 @@
             "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxXzBiN2ZCa25kZG9vckFvM1RIWkNJM2dPODVBQjFXWVZleFlRdFRWMEliV0o2Z0toa3pHenpkd2phTkg5c3JWeWpjSU9oWHdaUTZFSnJoYXNjc3RoMzYyM1Y0NGFUdGxYdGpBY29lNms2UWs?oc=5",
             "published": "2026-11-24T18:09:26+09:00",
             "source": "ニコニコニュース"
+        },
+        {
+            "company_id": "panasonic_homes",
+            "title": "名古屋にてパナソニック ホームズ株式会社が建築した新築アパートメントホテル「HOTEL TRS NAGOYA」の運営を開始。2026年11月13日より予約受付。 - PR TIMES",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95X2xFMjNLb3R1UUtHRC1mQmdpNXk5RF9tbDN5VjV1YmhQcV9PQTNzUkxDT1FVbklGNWRSQTZtUzlNNUtZWVdBeDBPREZNT2hzR1pkdjh3YmV2LXpSajRxZ2hyUWtBbmpwakFn?oc=5",
+            "published": "2026-11-24T17:00:00+09:00",
+            "source": "PR TIMES"
         },
         {
             "company_id": "panasonic_homes",
@@ -5880,13 +5887,6 @@
             "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pUVFXYURUQm82cEJpaW15SFNxLWdRVXFSb2luQ3VuQWJFQ21IYTFLMG9NanI3aVRFNUJkNENlalNheVA4T0RoMEVxOVRhSzNqR0txZnJid21TSnlaSnZB?oc=5",
             "published": "2026-09-14T16:00:00+09:00",
             "source": "千葉テレビ放送株式会社"
-        },
-        {
-            "company_id": "panasonic_homes",
-            "title": "パナソニックホームズ、地盤考察書の運用を開始=災害リスク事前共有で安心感醸成 - 住宅産業新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15b2gwLXNhRC1PZEZuQVVqelNWc2R3S293TGVpMGlUTmJCQzFNcmM3bUl1NGZ3dko5dElXYzd2eExKTFoyVHg5X19PZHI?oc=5",
-            "published": "2026-09-14T06:15:05+09:00",
-            "source": "住宅産業新聞"
         },
         {
             "company_id": "mitsui_home",
