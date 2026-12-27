@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-27T20:04:02.707085+09:00",
+    "generated_at": "2026-12-28T02:20:06.816134+09:00",
     "articles": [
         {
             "company_id": "hebel_haus",
@@ -107,9 +107,23 @@
             "source": "ニコニコニュース"
         },
         {
+            "company_id": "hebel_haus",
+            "title": "【旭化成ホームズ】新春来場予約キャンペーン開催 - 朝日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkajl4NVZnRU1VcDBkTEVNaVpaSnFvNWpsRFRBRUNtMXhTY3ZLd0NNeFlsZE9KNS1tQWptZjl6MjJVeE41NDF3OS1tQ0wxTlQySjRCTE1Rczg2c0M5X0pwQUZWRjRBVmc?oc=5",
+            "published": "2026-12-25T17:00:00+09:00",
+            "source": "朝日新聞"
+        },
+        {
             "company_id": "sumitomo_forestry",
             "title": "住友林業(株)【1911】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bUJfR1A5VWdKakxRN0dJUzNqd3d6eGtaQzczNnZpc1pCZTgyYWNub0xpRzhBb2xCVHpfQlRpQkp1QVV1bkxfVTk5RXNSWjFNZUE?oc=5",
+            "published": "2026-12-25T17:00:00+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sumitomo_forestry",
+            "title": "住友林業(株)【1911】：掲示板 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMkUtWjFpU3RmWDJVYm9DRGk5X25YLXM5bVVMTWN1MUlxLUNxcDRodDFCV0pITDdndXpXbm1Sb1VwYnk5blJCWEh6M3ZiV0RsREVfYjBobEJSUQ?oc=5",
             "published": "2026-12-25T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
         },
@@ -147,6 +161,27 @@
             "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQlRhUk9aOE0zUjkxZTNjQ29nM3NNN21ORmxEdGVFZXJqbFB5dF9VOUo3emNIeExpQVp4MXd1enZpNU50VjkzVEJ3VTJXWTRJOWhKTmZydXJKbWVIbnNDd1dpd0ZCWGRBZXlSU0hwWjJaR3R3XzhfazBtOWxjZFdaV21EdlQ?oc=5",
             "published": "2026-12-25T17:00:00+09:00",
             "source": "www.rakumachi.jp"
+        },
+        {
+            "company_id": "daiwa_house",
+            "title": "大和ハウス工業(株)【1925】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RnRlSVBqVUVBTGZ4dEd0d0lSYTJWcTItQVFjRktudUxfR3gtUGtKSVdQUmFyb3M4TmRvNmFOeVU2QTN5T3VNcTcxMVo1bmFfNnc?oc=5",
+            "published": "2026-12-25T15:56:57+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_heim",
+            "title": "積水化学工業(株)【4204】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SSnVPT3BiOWRaMG1rQi00THZ1RnIyR1V5NEhxSG1QUi16dFdFQzFibDJ6cVZOUDRkQjZ4UjVYYXhmR0hraGNJdHJsNjhES3VLakZqRURSbnRTWXBnMVJN?oc=5",
+            "published": "2026-12-25T15:56:09+09:00",
+            "source": "Yahoo!ファイナンス"
+        },
+        {
+            "company_id": "sekisui_house",
+            "title": "積水ハウス(株)【1928】：株価・株式情報 - Yahoo!ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4bnNoOHdLOXR0Y0NfbkJXY3VpSDJ2Qm1jM3RFY0Y5Z2FRMTFCaDFBWmxaYkpkRTN6TUdocVZhaFBmcExnb0NTV1pqWnh6aUdGVkE?oc=5",
+            "published": "2026-12-25T15:55:55+09:00",
+            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "daiwa_house",
@@ -567,13 +602,6 @@
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LSy1DQ1ZnRDB1WTEwaS0wR3pZNzE0b18tS3otVlJheDd1cTVSTS1NSC14NW9uODJ5ZjJzckd0S2NnbUZOcldnaDlHc3Q4YVBkQkRwSGl0TmxnSDI0WnhOeWp0RHd1akx6M2trV19aanZLQQ?oc=5",
             "published": "2026-12-23T14:46:52+09:00",
             "source": "山陽新聞"
-        },
-        {
-            "company_id": "hebel_haus",
-            "title": "【旭化成ホームズ】新春来場予約キャンペーン開催 - 朝日新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkajl4NVZnRU1VcDBkTEVNaVpaSnFvNWpsRFRBRUNtMXhTY3ZLd0NNeFlsZE9KNS1tQWptZjl6MjJVeE41NDF3OS1tQ0wxTlQySjRCTE1Rczg2c0M5X0pwQUZWRjRBVmc?oc=5",
-            "published": "2026-12-23T13:00:15+09:00",
-            "source": "朝日新聞"
         },
         {
             "company_id": "mitsui_home",
@@ -1447,20 +1475,6 @@
             "company_id": "sumitomo_forestry",
             "title": "住友林業(株)【1911】：株主優待 - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5leGhDT19MNUxzdXBBdUNHcURXQWZfTDk5Qk5uenkwTzNJdkJrbjFlREJ3SWdoOWhQeHlvZUhLejJ2U0pZcWNWaTN3Ykc2LUV4SERKVWRNaElIRGVuN3hz?oc=5",
-            "published": "2026-12-18T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sumitomo_forestry",
-            "title": "住友林業(株)【1911】：掲示板 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xMkUtWjFpU3RmWDJVYm9DRGk5X25YLXM5bVVMTWN1MUlxLUNxcDRodDFCV0pITDdndXpXbm1Sb1VwYnk5blJCWEh6M3ZiV0RsREVfYjBobEJSUQ?oc=5",
-            "published": "2026-12-18T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "daiwa_house",
-            "title": "大和ハウス工業(株)【1925】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53RnRlSVBqVUVBTGZ4dEd0d0lSYTJWcTItQVFjRktudUxfR3gtUGtKSVdQUmFyb3M4TmRvNmFOeVU2QTN5T3VNcTcxMVo1bmFfNnc?oc=5",
             "published": "2026-12-18T17:00:00+09:00",
             "source": "Yahoo!ファイナンス"
         },
@@ -2361,13 +2375,6 @@
             "source": "住宅産業新聞"
         },
         {
-            "company_id": "sekisui_heim",
-            "title": "積水化学工業(株)【4204】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SSnVPT3BiOWRaMG1rQi00THZ1RnIyR1V5NEhxSG1QUi16dFdFQzFibDJ6cVZOUDRkQjZ4UjVYYXhmR0hraGNJdHJsNjhES3VLakZqRURSbnRTWXBnMVJN?oc=5",
-            "published": "2026-12-11T15:57:18+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
             "company_id": "sekisui_house",
             "title": "積水ハウス(株)【1928】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
             "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTmR6dWZuaUF6UEQxcTZVblhhMzdqd2l0eE43OURLakJveTNwUjdWbFZfNTBGR1BDb2dvSG1CdVpHNk5CSzRnc1pEUGRDNnFJUXl2ZnhQUjYxU3R0TlRr?oc=5",
@@ -2607,6 +2614,13 @@
         },
         {
             "company_id": "sekisui_house",
+            "title": "積水ハウス株が一進一退 2〜10月純利益、市場予想下振れ - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhMWczS1g5bTBBT0FwZG5vS3J0QWNyZzlhNllIVkhEOVR5bm92cUlFN1llZ1lsS2hKX3dOc2tJN1B5bnJUUmNJM3NRNUw1aDhLX1dLQ29NS0c3LVhuS3ZZZ25uZ3VDSW1nODYxVw?oc=5",
+            "published": "2026-12-10T17:00:00+09:00",
+            "source": "日本経済新聞"
+        },
+        {
+            "company_id": "sekisui_house",
             "title": "積水ハウスが9年ぶりにトップ交代へ 新社長には大村泰志氏が昇格 - ITmedia",
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwVFJMeDlKdWVRdC1WMG9ReDNoQ1VHYkItZjlRWUR6NXZweHY1aUFzTGE0c01YeWs1bnBpZm5kZVFjUkRhemFJNUdLcDA4ZU5BcGVjMUFnWWFnY2xhV0lmdk8zMzVhMzQ2NUxPd1lWWmJaUQ?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
@@ -2632,20 +2646,6 @@
             "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxTER0RFFkVE9CMFlSdjNFRWpZaG9OQlU3QS1RX1RrTW5NNlVzblJLVklUckZsVklMTGp0MW5IMXdxczVmQ1haZGhhMVU2MDIwT2NiLVBLYkJmUGRSbGwxV2VBaGhYZkctSVE?oc=5",
             "published": "2026-12-10T17:00:00+09:00",
             "source": "日本経済新聞"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "積水ハウス、第3四半期累計連結純利益10．5％増 1624億9800万円(時事通信) - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnF6c1hvSEtvQmZ4TkJDZ1NwUjU1UkZpTmotYWh1dHozTW5JTEhRNWp4Z1JfeDc5X1BRUlotSkoyLXJmeDR4WXlZaWdUcGV2WTduNUtvLTEyQTl4b3ZPVTREYXZzYmMxSjh4M2dLRlAyY2NncmtXb0dybGgzajV4OTZfeVB3bE0?oc=5",
-            "published": "2026-12-10T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
-        },
-        {
-            "company_id": "sekisui_house",
-            "title": "【決算速報】積水ハウス---27年1月期3Qは増益、経常利益は14.5％増(フィスコ) - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWU4eDh6d3NVdnNndnN1R0FOb1lPMldUNnZyOUdvcDVtWEZIMEt0UlhMWEJUdDRhNG03YUViZERVekdXVXpFbXJqVHNfWl8wN2RpT3NXQzJVaGR4X1RyUlg3bkFsU1VmSTVtZlNId3JxUWlwVDRvN3F1aGRRQ0NRaEdwaU15djA?oc=5",
-            "published": "2026-12-10T17:00:00+09:00",
-            "source": "Yahoo!ファイナンス"
         },
         {
             "company_id": "sekisui_heim",
@@ -3132,6 +3132,13 @@
         },
         {
             "company_id": "ichijo_komuten",
+            "title": "【一条工務店】1.5階建ての新提案「aria」発売記念＆先行予約キャンペーン - 家サイト",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kNXB1NnNiazc5aTFBTS1wbkttVXQzZXVuRk9pTWRDY3BDMDJ5X0R6blhZa3Y2SzUwbjdsUG1EV2xMbmNDXzlhaVU0aEtrQ20yY3VKY25XVEg2Rkl4NU9LdEtwTlEtQTNYWGdqNUpn?oc=5",
+            "published": "2026-12-06T12:40:09+09:00",
+            "source": "家サイト"
+        },
+        {
+            "company_id": "ichijo_komuten",
             "title": "「工務店のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアイフルホーム（言及率27. - ニコニコニュース",
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mYkZ3ODQ5Mm5ZSElsSk9rX3JtSE9SVDNLZ1dkalNLWDdZZUVBRm12T3dJdDZWRHhBYjlMbGtlc2pEdDRkVTlyM3UzR1JzZDhmcWNnUXYwZEY4YVlRT3Uwek9IU0puUQ?oc=5",
             "published": "2026-12-06T12:15:15+09:00",
@@ -3213,13 +3220,6 @@
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zbGx5R09wWjhaU3JEREJCajNmY3ctdV95RHVxVjFLcjNxRVJfVm13cThSRkt4WmxOZGNkWVhQRE9lMWxsOHoxaDM0NkxpamlEX1E?oc=5",
             "published": "2026-12-04T17:00:00+09:00",
             "source": "新建ハウジング"
-        },
-        {
-            "company_id": "ichijo_komuten",
-            "title": "【一条工務店】1.5階建ての新提案「aria」発売記念＆先行予約キャンペーン - 家サイト",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kNXB1NnNiazc5aTFBTS1wbkttVXQzZXVuRk9pTWRDY3BDMDJ5X0R6blhZa3Y2SzUwbjdsUG1EV2xMbmNDXzlhaVU0aEtrQ20yY3VKY25XVEg2Rkl4NU9LdEtwTlEtQTNYWGdqNUpn?oc=5",
-            "published": "2026-12-04T17:00:00+09:00",
-            "source": "家サイト"
         },
         {
             "company_id": "ichijo_komuten",
